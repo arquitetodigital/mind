@@ -80,345 +80,445 @@ fbq('track', 'ViewContent', {
 src="https://www.facebook.com/tr?id=2251275608948864&ev=PageView&noscript=1"/></noscript>
 <!-- ===== FIM TRACKING ===== -->
 <style>
-  :root{--ink:#0f1111;--muted:#565959;--line:#d5d9d9;--link:#007185;--buy:#ffa41c;--buy-b:#ff8f00;--cart:#ffd814;--cart-b:#fcd200;--green:#067d62;--bg:#fff;--soft:#f7f8f8}
+  :root{--navy:#162b3a;--yellow:#ffcf40;--orange:#ff6b3d;--orange-d:#e4542a;--ink:#16202a;--muted:#5b6670;--line:#e3e7ea;--soft:#f5f7f9;--cream:#fff8e6;--green:#1f8a5b}
   *{box-sizing:border-box}
-  body{margin:0;font-family:"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.45}
-  a{color:var(--link);text-decoration:none}
-  .topbar{background:#1d2b36;color:#fff;padding:10px 20px;display:flex;align-items:center;justify-content:space-between}
-  .brand{font-weight:700;letter-spacing:.3px}
-  .brand span{color:#ffb347}
-  .ship{font-size:13px;opacity:.85}
-  .notice{background:#e7f4f5;color:#0f4a52;text-align:center;font-size:14px;padding:8px}
-  .wrap{max-width:1180px;margin:0 auto;padding:18px 20px 40px}
-  .crumbs{font-size:12px;color:var(--muted);margin-bottom:14px}
-  .product{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) 280px;gap:28px;align-items:start}
-  /* Gallery */
-  .gallery{display:flex;gap:10px;position:sticky;top:12px}
-  .thumbs{display:flex;flex-direction:column;gap:8px}
-  .thumb{width:46px;height:58px;border:1px solid var(--line);border-radius:6px;cursor:pointer;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#fff;font-size:20px}
-  .thumb.on{border-color:#e77600;box-shadow:0 0 0 2px #f9d29d}
-  .stage{flex:1;border-radius:6px;display:flex;align-items:center;justify-content:center;min-height:430px;background:var(--soft)}
-  .cover{width:100%;max-width:300px;aspect-ratio:300/390;border-radius:4px 10px 10px 4px;background:linear-gradient(160deg,#16525c 0%,#0e3940 100%);color:#fff;position:relative;overflow:hidden;box-shadow:12px 14px 30px rgba(0,0,0,.28), inset 8px 0 0 rgba(0,0,0,.18);padding:22px 20px}
-  .cover .imprint{font-size:10px;letter-spacing:2px;text-transform:uppercase;opacity:.8}
-  .cover h2{font-family:Georgia,serif;font-size:31px;line-height:1.02;margin:10px 0 6px;color:#ffcf5c;text-shadow:2px 2px 0 #0a2a30}
-  .cover .num{display:inline-block;background:#ff6b3d;color:#fff;font-weight:800;padding:5px 10px;border-radius:4px;font-size:15px;transform:rotate(-2deg)}
-  .cover .sub{font-size:12px;margin-top:8px;opacity:.9}
-  .cover svg{position:absolute;bottom:0;left:0;width:100%}
-  .scene{width:100%;max-width:420px}
-  .thumb img{width:100%;height:100%;object-fit:cover}
-  .hero{display:block;width:100%;max-width:460px;height:auto;border-radius:4px}
-  .cover-img{max-width:340px;box-shadow:10px 12px 26px rgba(0,0,0,.25)}
-  .stage{padding:16px}
-  .showcase{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}
-  .showcase img{width:100%;border-radius:8px}
-  @media (max-width:1100px){.showcase{grid-template-columns:1fr}}
-  /* Info */
-  h1{font-size:24px;font-weight:500;line-height:1.3;margin:0 0 4px}
-  .by{font-size:14px;margin-bottom:8px}
-  .badge{display:inline-block;background:#232f3e;color:#fff;font-size:12px;padding:3px 8px;border-radius:3px;margin-right:6px}
-  hr{border:0;border-top:1px solid var(--line);margin:14px 0}
-  .price{font-size:28px;font-weight:500}
-  .price sup{font-size:13px;top:-.9em}
-  .formats{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
-  .fmt{border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:13px;min-width:130px}
-  .fmt.on{border-color:#e77600;background:#fef8f2;box-shadow:0 0 0 1px #e77600}
-  .fmt b{display:block;font-size:14px}
-  .fmt.off{opacity:.55}
-  .about h3{font-size:16px;margin:0 0 6px}
-  .about ul{padding-left:18px;margin:0}
-  .about li{margin-bottom:7px}
-  .details{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;text-align:center;font-size:12px;margin-top:14px}
-  .details div{border-right:1px solid var(--line);padding:4px}
-  .details div:last-child{border:0}
-  .details .ic{font-size:20px}
-  .details b{display:block;font-size:13px}
-  /* Buy box */
-  .buybox{border:1px solid var(--line);border-radius:8px;padding:18px;position:sticky;top:12px}
-  .buybox .price{font-size:26px}
-  .instock{color:var(--green);font-size:17px;margin:10px 0}
-  .small{font-size:13px;color:var(--muted)}
-  .btn{display:block;width:100%;border-radius:100px;padding:11px;font-size:14px;text-align:center;border:1px solid;cursor:pointer;margin-top:9px;color:var(--ink);font-weight:500}
-  .btn.cart{background:var(--cart);border-color:var(--cart-b)}
-  .btn.buy{background:var(--buy);border-color:var(--buy-b)}
-  .btn:hover{filter:brightness(.96)}
-  .secure{font-size:12px;color:var(--muted);margin-top:12px}
-  .secure div{display:flex;justify-content:space-between;padding:2px 0}
-  /* Sections */
-  section.block{border-top:1px solid var(--line);margin-top:34px;padding-top:24px}
-  section.block h2{font-size:22px;margin:0 0 14px}
-  .levels{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-  .lvl{border:1px solid var(--line);border-radius:8px;padding:14px}
-  .lvl .tag{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px}
-  .lvl h4{margin:6px 0 4px;font-size:17px}
-  .bar{height:6px;border-radius:3px;background:#eee;margin-top:10px;overflow:hidden}
-  .bar i{display:block;height:100%}
-  .challenge{display:grid;grid-template-columns:1.2fr 1fr;gap:26px;align-items:center}
-  .find{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
-  .find span{border:1px dashed #999;border-radius:6px;padding:6px 10px;font-size:14px}
-  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .step{background:var(--soft);border-radius:8px;padding:16px}
-  .step .n{width:28px;height:28px;border-radius:50%;background:#1d2b36;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;margin-bottom:8px}
-  .who{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  .who div{border-left:3px solid #ff6b3d;padding-left:12px}
-  details{border-bottom:1px solid var(--line);padding:12px 0}
-  summary{cursor:pointer;font-weight:600}
-  details p{margin:8px 0 0;color:#333}
-  .guarantee{display:flex;gap:16px;align-items:center;background:#f0f7f4;border-radius:8px;padding:18px}
-  .seal{flex:none;width:84px;height:84px;border-radius:50%;background:var(--green);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;line-height:1.05;text-align:center;font-size:13px}
-  .seal b{font-size:26px}
-  footer{border-top:1px solid var(--line);margin-top:40px;padding:20px;text-align:center;font-size:12px;color:var(--muted)}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:#fff;font-size:16px;line-height:1.55}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+  /* announcement + header */
+  .announce{background:var(--navy);color:#fff;text-align:center;font-size:14px;font-weight:700;letter-spacing:.3px;padding:9px 12px}
+  .announce b{color:var(--yellow)}
+  header{border-bottom:1px solid var(--line);background:#fff}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .logo{font-weight:900;font-size:19px;letter-spacing:.2px;text-decoration:none;color:var(--navy)}
+  .logo span{color:var(--orange)}
+  .hbtn{background:var(--orange);color:#fff;text-decoration:none;font-weight:800;font-size:14px;padding:9px 16px;border-radius:999px}
+  /* buttons */
+  .cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;background:var(--orange);color:#fff;text-decoration:none;font-weight:900;font-size:19px;letter-spacing:.3px;padding:17px 20px;border-radius:999px;box-shadow:0 5px 0 var(--orange-d);transition:transform .08s}
+  .cta:hover{transform:translateY(1px);box-shadow:0 4px 0 var(--orange-d)}
+  .cta small{font-weight:700;opacity:.9;font-size:15px}
+  .cta.inline{display:inline-flex;width:auto;padding:15px 34px}
+  /* hero */
+  .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:44px;padding:30px 0 40px;align-items:start}
+  .gal{position:sticky;top:14px}
+  .main{position:relative;background:var(--soft);border-radius:14px;overflow:hidden;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center}
+  .main img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+  .main .arrow{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.92);box-shadow:0 2px 8px rgba(0,0,0,.18);font-size:22px;cursor:pointer;color:var(--navy)}
+  .main .prev{left:10px}.main .next{right:10px}
+  .tlist{display:flex;gap:8px;margin-top:10px;overflow-x:auto;padding-bottom:4px}
+  .tlist img{width:72px;height:72px;object-fit:cover;border-radius:8px;border:2px solid transparent;cursor:pointer;flex:none;background:var(--soft)}
+  .tlist img.on{border-color:var(--orange)}
+  .eyebrow{display:inline-block;background:var(--cream);color:#8a5a00;font-weight:800;font-size:12px;letter-spacing:1px;text-transform:uppercase;padding:5px 10px;border-radius:6px}
+  h1{font-size:36px;line-height:1.12;margin:12px 0 8px;font-weight:900;color:var(--navy)}
+  .subtitle{font-size:18px;color:var(--muted);margin:0 0 12px}
+  .sample-link{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--navy);background:#eef4f8;border:1px dashed #9fb6c6;border-radius:10px;padding:9px 13px;text-decoration:none;font-size:15px;margin-bottom:16px}
+  .sample-link:hover{background:#e3eef5}
+  .bullets{list-style:none;padding:0;margin:0 0 18px}
+  .bullets li{padding:6px 0;font-size:16px}
+  .pricebox{border:2px solid var(--navy);border-radius:14px;padding:16px 18px;margin-bottom:14px;background:#fff}
+  .pricerow{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .price{font-size:40px;font-weight:900;color:var(--navy);line-height:1}
+  .price small{font-size:15px;font-weight:700;color:var(--muted);margin-left:6px}
+  .fmt{font-size:14px;font-weight:700;color:var(--green)}
+  .opts{display:flex;gap:8px;margin:14px 0}
+  .opt{flex:1;border:2px solid var(--line);border-radius:10px;padding:9px 11px;font-size:13px;color:var(--muted)}
+  .opt b{display:block;color:var(--ink);font-size:15px}
+  .opt.on{border-color:var(--orange);background:#fff5f1}
+  .opt.off{opacity:.55}
+  .trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px;text-align:center;font-size:12.5px;color:var(--muted);font-weight:600}
+  .trust div{background:var(--soft);border-radius:10px;padding:9px 4px}
+  .trust i{display:block;font-style:normal;font-size:20px}
+  .note{font-size:13px;color:var(--muted);margin-top:12px}
+  /* strip */
+  .strip{background:var(--yellow)}
+  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:16px 20px;text-align:center;font-weight:800;color:var(--navy);font-size:15px}
+  /* sections */
+  section{padding:58px 0}
+  section.alt{background:var(--soft)}
+  h2{font-size:32px;line-height:1.15;margin:0 0 14px;font-weight:900;color:var(--navy)}
+  .center{text-align:center}
+  .lead{font-size:18px;color:var(--muted);max-width:720px;margin:0 auto 26px}
+  .feat{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+  .feat+.feat{margin-top:56px}
+  .feat.rev .fimg{order:2}
+  .fimg img{border-radius:14px;box-shadow:0 10px 30px rgba(22,43,58,.12)}
+  .feat h3{font-size:27px;line-height:1.2;margin:0 0 10px;color:var(--navy);font-weight:900}
+  .feat p{margin:0 0 12px;color:#33404b}
+  .feat ul{padding-left:20px;margin:0 0 16px}
+  .feat li{margin-bottom:6px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card .em{font-size:30px}
+  .card h4{margin:6px 0 6px;font-size:18px;color:var(--navy)}
+  .card p{margin:0;color:var(--muted);font-size:15px}
+  /* try it */
+  .try{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+  .tryimg{position:relative;border:3px solid var(--navy);border-radius:14px;overflow:hidden;background:#fff}
+  .tryimg img{width:100%}
+  .find{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+  .find span{background:#fff;border:2px dashed #9fb6c6;border-radius:8px;padding:6px 11px;font-weight:700;font-size:15px}
+  .timer{font-size:44px;font-weight:900;color:var(--orange);font-variant-numeric:tabular-nums}
+  .btn2{display:inline-block;border:2px solid var(--navy);color:var(--navy);background:#fff;font-weight:800;padding:12px 18px;border-radius:999px;text-decoration:none;cursor:pointer;font-size:15px;margin:4px 6px 4px 0}
+  /* inside / value */
+  .inside{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .stack{background:#fff;border:2px solid var(--navy);border-radius:16px;overflow:hidden}
+  .stack .row{display:flex;justify-content:space-between;gap:12px;padding:13px 18px;border-bottom:1px solid var(--line)}
+  .stack .row span:last-child{font-weight:800;color:var(--green);white-space:nowrap}
+  .stack .tot{background:var(--navy);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:16px 18px;font-weight:800}
+  .stack .tot b{font-size:30px;color:var(--yellow)}
+  /* compare */
+  table.cmp{width:100%;border-collapse:separate;border-spacing:0;max-width:780px;margin:0 auto;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .cmp th,.cmp td{padding:13px 14px;text-align:center;border-bottom:1px solid var(--line);font-size:15px}
+  .cmp th{background:var(--navy);color:#fff}
+  .cmp th.us{background:var(--orange)}
+  .cmp td:first-child{text-align:left;font-weight:700}
+  .cmp td.us{background:#fff5f1;font-size:19px}
+  .cmp tr:last-child td{border-bottom:0}
+  /* guarantee / faq / final */
+  .guar{display:flex;gap:26px;align-items:center;max-width:820px;margin:0 auto;background:#eef8f2;border:2px solid #bfe3cf;border-radius:16px;padding:26px}
+  .seal{flex:none;width:118px;height:118px;border-radius:50%;background:var(--green);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;line-height:1.05;text-align:center;font-size:13px;box-shadow:0 0 0 6px #fff,0 0 0 8px var(--green)}
+  .seal b{font-size:38px}
+  .faq{max-width:820px;margin:0 auto}
+  details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 18px;margin-bottom:10px}
+  summary{cursor:pointer;font-weight:800;list-style:none;padding:16px 26px 16px 0;position:relative;color:var(--navy)}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:0;top:12px;font-size:24px;color:var(--orange)}
+  details[open] summary::after{content:"–"}
+  details p{margin:0 0 16px;color:#33404b}
+  .final{background:var(--navy);color:#fff;text-align:center}
+  .final h2{color:#fff}
+  .final .lead{color:#c9d6df}
+  .final .cover{width:230px;margin:0 auto 22px;border-radius:6px;box-shadow:0 14px 40px rgba(0,0,0,.4)}
+  .final .cta{max-width:460px;margin:0 auto}
+  .final .note{color:#c9d6df}
+  footer{padding:26px 20px 30px;text-align:center;font-size:12.5px;color:var(--muted);line-height:1.7}
+  footer a{color:var(--muted)}
   .sticky{display:none}
-  @media (max-width:1100px){
-    .product{grid-template-columns:1fr}
-    .gallery,.buybox{position:static}
-    .stage{min-height:360px}
-    .levels{grid-template-columns:1fr 1fr}
-    .challenge,.steps,.who{grid-template-columns:1fr}
-    .details{grid-template-columns:repeat(3,1fr)}
-    .sticky{display:flex;position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);padding:10px 14px;gap:10px;align-items:center;z-index:9}
-    .sticky .btn{margin:0;flex:1}
-    body{padding-bottom:70px}
+  @media (max-width:900px){
+    h1{font-size:28px}
+    h2{font-size:26px}
+    .hero,.feat,.try,.inside{grid-template-columns:minmax(0,1fr);gap:24px}
+    .hero{padding-top:14px}
+    .gal{position:static}
+    .feat.rev .fimg{order:0}
+    .cards{grid-template-columns:minmax(0,1fr)}
+    .strip .wrap{grid-template-columns:1fr 1fr;font-size:14px}
+    section{padding:42px 0}
+    .guar{flex-direction:column;text-align:center}
+    .hbtn{display:none}
+    .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;border-top:1px solid var(--line);padding:10px 14px;gap:12px;align-items:center;box-shadow:0 -4px 16px rgba(0,0,0,.08);transform:translateY(110%);transition:transform .2s}
+    .sticky.show{transform:none}
+    .sticky .cta{font-size:16px;padding:13px}
+    .sticky .note{white-space:nowrap}
+    .cta{font-size:17px;padding:16px 14px;white-space:nowrap;gap:6px}
+    .cta small{font-size:14px}
+    .sticky b{font-size:20px;color:var(--navy)}
+    body{padding-bottom:76px}
   }
 </style>
 </head>
 <body>
 
-<div class="topbar">
-  <div class="brand">🔍 Lookout Lane <span>Press</span></div>
-  <div class="ship">Instant digital download · Print at home</div>
-</div>
-<div class="notice">🎄 Holiday break is coming: print 100 screen-free scenes tonight.</div>
+<div class="announce">🎄 HOLIDAY BREAK SPECIAL: <b>1,500 hidden objects for $4.97</b> · Instant download, print tonight</div>
+<header><div class="wrap">
+  <a class="logo" href="#top">🔍 Lookout Lane <span>Press</span></a>
+  <a class="hbtn" href="https://pay.hotmart.com/U108778720C?checkoutMode=10">Get it · $4.97</a>
+</div></header>
 
-<div class="wrap">
-  <div class="crumbs">Books › Children's Books › Activities, Crafts &amp; Games › Seek &amp; Find</div>
-
-  <div class="product">
-    <!-- GALLERY -->
-    <div class="gallery">
-      <div class="thumbs">
-        <div class="thumb on" data-view="cover"><img src="cover.webp" alt="Cover"></div>
-        <div class="thumb" data-view="mockup"><img src="mockup.webp" alt="Book on table"></div>
-        <div class="thumb" data-view="scene">🔍</div>
-        <div class="thumb" data-view="levels">📊</div>
+<!-- ============ HERO ============ -->
+<div class="wrap" id="top">
+  <div class="hero">
+    <div class="gal">
+      <div class="main">
+        <img id="mainImg" src="lp/cover.jpg" alt="The Hardest Seek & Find Book Ever cover">
+        <button class="arrow prev" aria-label="Previous image">‹</button>
+        <button class="arrow next" aria-label="Next image">›</button>
       </div>
-      <div class="stage" id="stage"></div>
-    </div>
-
-    <!-- INFO -->
-    <div class="info">
-      <h1>The Hardest Seek &amp; Find Book Ever: 1,500 Hidden Objects to Find. 100 Mind-Bending Scenes for Ages 8 to 108 (Printable Edition)</h1>
-      <div class="by">by <a href="#">Lookout Lane Press</a> (Author)</div>
-      <span class="badge">New Release</span><span class="small">in Seek &amp; Find Activity Books</span>
-      <hr>
-      <div class="price"><sup>$</sup>4<sup>97</sup></div>
-      <div class="small">Less than a cup of coffee. One download, unlimited prints for your family.</div>
-
-      <div class="formats">
-        <div class="fmt on"><b>Printable PDF</b>$4.97 · Instant download</div>
-        <div class="fmt off"><b>Paperback</b>Coming soon</div>
-      </div>
-
-      <hr>
-      <div class="about">
-        <h3>About this item</h3>
-        <ul>
-          <li><b>1,500 HIDDEN OBJECTS:</b> 100 detailed black-and-white scenes, each with 15 sneaky objects hidden in plain sight: a spoon in a tree, a key in a cat's tail, a carrot in a cloud.</li>
-          <li><b>IT REALLY GETS HARD:</b> four levels, from <i>Warm-Up</i> to <i>Impossible</i>. The first pages build confidence; the last ones stump grown-ups.</li>
-          <li><b>SCREEN-FREE FUN:</b> perfect for restaurants, car rides, waiting rooms, rainy days and holiday break. Just a pencil and a sharp eye.</li>
-          <li><b>THE WHOLE FAMILY PLAYS:</b> kids race each other, parents "help" (and get hooked), grandparents bring it out every visit.</li>
-          <li><b>FULL ANSWER KEY INCLUDED:</b> every object circled, so nobody stays stuck forever. Plus a printable "Master Seeker" certificate.</li>
-          <li><b>INSTANT DOWNLOAD:</b> get the PDF by email in minutes and print on standard Letter paper, as many copies as your family needs.</li>
-        </ul>
-      </div>
-
-      <div class="details">
-        <div><div class="ic">📄</div><b>100</b>scenes</div>
-        <div><div class="ic">🔍</div><b>1,500</b>objects</div>
-        <div><div class="ic">📈</div><b>4</b>levels</div>
-        <div><div class="ic">🧒</div><b>8–108</b>ages</div>
-        <div><div class="ic">🖨️</div><b>Letter</b>8.5×11 in</div>
+      <div class="tlist" id="thumbs">
+        <img class="on" src="lp/cover.jpg" alt="Cover">
+        <img src="mockup.webp" alt="Printed pages on a kitchen table">
+        <img src="lp/g3-real-page.jpg" alt="A real page from the book">
+        <img src="lp/g4-levels.jpg" alt="Level 1 vs Level 4">
+        <img src="lp/g5-answer-key.jpg" alt="Answer key">
+        <img src="lp/g6-print-at-home.jpg" alt="Print at home">
+        <img src="lp/g7-certificate.jpg" alt="Master Seeker certificate">
       </div>
     </div>
 
-    <!-- BUY BOX -->
-    <aside class="buybox">
-      <div class="price"><sup>$</sup>4<sup>97</sup></div>
-      <div class="small">Printable PDF · Instant download · No shipping</div>
-      <div class="instock">Available now</div>
-      <div class="small">Delivered instantly to your email after checkout.</div>
-      <a class="btn cart" href="https://pay.hotmart.com/U108778720C?checkoutMode=10">Get Instant Access</a>
-      <a class="btn buy" href="https://pay.hotmart.com/U108778720C?checkoutMode=10">Buy Now</a>
-      <div class="secure">
-        <div><span>Payment</span><span>Secure checkout 🔒</span></div>
-        <div><span>Delivery</span><span>Email, in minutes</span></div>
-        <div><span>Returns</span><span>30-day guarantee</span></div>
+    <div>
+      <span class="eyebrow">Printable Edition · New</span>
+      <h1>The Hardest Seek &amp; Find Book Ever</h1>
+      <p class="subtitle">1,500 hidden objects across 100 scenes that start easy… and end up stumping the grown-ups.</p>
+      <a class="sample-link" href="lp/free-sample-page.pdf" target="_blank" rel="noopener" data-sample>📄 Try before you buy? Download a real page free</a>
+
+      <ul class="bullets">
+        <li>🔍 <b>1,500 hidden objects</b>, 15 on every page</li>
+        <li>📈 <b>4 levels</b>: Warm-Up, Tricky, Expert and Impossible</li>
+        <li>📵 <b>Screen-free fun</b> for car rides, restaurants and rainy days</li>
+        <li>✅ <b>Full answer key</b> + "Master Seeker" certificate</li>
+        <li>🖨️ <b>Print at home</b>, as many copies as your family needs</li>
+      </ul>
+
+      <div class="pricebox">
+        <div class="pricerow">
+          <div class="price">$4.97<small>one-time</small></div>
+          <div class="fmt">● Instant PDF download</div>
+        </div>
+        <div class="opts">
+          <div class="opt on"><b>Printable PDF</b>$4.97 · Instant</div>
+          <div class="opt off"><b>Paperback</b>Coming soon</div>
+        </div>
+        <a class="cta" href="https://pay.hotmart.com/U108778720C?checkoutMode=10">GET INSTANT ACCESS <small>· $4.97</small></a>
+        <div class="trust">
+          <div><i>⚡</i>Instant download</div>
+          <div><i>🔒</i>Secure checkout</div>
+          <div><i>🛡️</i>30-day guarantee</div>
+        </div>
       </div>
-    </aside>
+      <p class="note">📄 This is a digital product: you receive a printable PDF by email. Book images are illustrations; no physical book is shipped.</p>
+    </div>
   </div>
-
-  <!-- TRY IT -->
-  <section class="block">
-    <div class="challenge">
-      <div id="sceneBig"></div>
-      <div>
-        <h2>Try it right now</h2>
-        <p>This is a mini preview scene. Can you find these 5 objects?</p>
-        <div class="find"><span>🔑 key</span><span>🥄 spoon</span><span>🎈 balloon</span><span>✏️ pencil</span><span>🐟 fish</span></div>
-        <p class="small">Found them? That was easier than page 1. The real book has <b>100 full-page scenes</b> and <b>1,500 objects</b>.</p>
-        <a class="btn buy" style="max-width:260px" href="https://pay.hotmart.com/U108778720C?checkoutMode=10">Get All 1,500, $4.97</a>
-        <p><a href="#" id="reveal">Show me the answers</a></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- LEVELS -->
-  <section class="block">
-    <h2>From "I found it!" to "WHERE IS THE CARROT?!"</h2>
-    <div class="levels">
-      <div class="lvl"><div class="tag" style="color:#2e9d5b">Level 1</div><h4>Warm-Up</h4><div class="small">Scenes 1–25 · Big, friendly objects to build confidence.</div><div class="bar"><i style="width:25%;background:#2e9d5b"></i></div></div>
-      <div class="lvl"><div class="tag" style="color:#d4a017">Level 2</div><h4>Tricky</h4><div class="small">Scenes 26–50 · Objects start blending into the lines.</div><div class="bar"><i style="width:50%;background:#d4a017"></i></div></div>
-      <div class="lvl"><div class="tag" style="color:#e46b1f">Level 3</div><h4>Expert</h4><div class="small">Scenes 51–75 · Rotated, tiny and hiding inside other things.</div><div class="bar"><i style="width:75%;background:#e46b1f"></i></div></div>
-      <div class="lvl"><div class="tag" style="color:#c0262d">Level 4</div><h4>Impossible</h4><div class="small">Scenes 76–100 · Grown-ups, this one is for you.</div><div class="bar"><i style="width:100%;background:#c0262d"></i></div></div>
-    </div>
-  </section>
-
-  <!-- SHOWCASE -->
-  <section class="block">
-    <div class="showcase">
-      <img src="mockup.webp" alt="The Hardest Seek &amp; Find Book Ever with printed pages on a kitchen table" loading="lazy">
-      <div>
-        <h2>Print it tonight. Play it at the kitchen table.</h2>
-        <p class="small">📄 You receive a printable PDF (instant download). Book image shown for illustration; no physical book is shipped.</p>
-        <p>Every scene is a full Letter-size page, ready to print in black and white, so kids can circle what they find and race each other on their own copies.</p>
-        <ul>
-          <li>100 scenes · 15 hidden objects each</li>
-          <li>Full answer key + "Master Seeker" certificate</li>
-          <li>Reprint any page, as many times as you want</li>
-        </ul>
-        <a class="btn buy" style="max-width:260px" href="https://pay.hotmart.com/U108778720C?checkoutMode=10">Get Instant Access, $4.97</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOW -->
-  <section class="block">
-    <h2>How it works</h2>
-    <div class="steps">
-      <div class="step"><div class="n">1</div><b>Checkout in 30 seconds</b><div class="small">Secure payment, $4.97 one time. No subscription.</div></div>
-      <div class="step"><div class="n">2</div><b>Get the PDF by email</b><div class="small">Download link arrives in minutes, on any device.</div></div>
-      <div class="step"><div class="n">3</div><b>Print and play tonight</b><div class="small">Print one page or all 100. Reprint whenever you want.</div></div>
-    </div>
-  </section>
-
-  <!-- WHO -->
-  <section class="block">
-    <h2>Who it's for</h2>
-    <div class="who">
-      <div><b>Parents</b><p class="small">Who want 45 quiet, screen-free minutes at dinner, in the car or before bed.</p></div>
-      <div><b>Grandparents</b><p class="small">Who want something to do <i>together</i> when the grandkids visit.</p></div>
-      <div><b>Puzzle-loving adults</b><p class="small">Who'd rather unwind with a pencil than another hour of scrolling.</p></div>
-    </div>
-  </section>
-
-  <!-- GUARANTEE -->
-  <section class="block">
-    <div class="guarantee">
-      <div class="seal"><b>30</b>DAY<br>GUARANTEE</div>
-      <div><b>Find them all, or your money back.</b><br><span class="small">If your family doesn't love it, email us within 30 days and we'll refund every cent. No questions asked.</span></div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="block">
-    <h2>Questions &amp; answers</h2>
-    <details><summary>Is this a physical book?</summary><p>No. It's a high-resolution printable PDF delivered instantly by email. You print it at home or at any print shop. A paperback edition is coming soon.</p></details>
-    <details><summary>What ages is it for?</summary><p>Ages 8 and up. Levels 1–2 are great for younger kids with a little help; Levels 3–4 challenge teens and adults.</p></details>
-    <details><summary>Can I print it more than once?</summary><p>Yes. Print as many copies as your own family needs, so siblings can race on the same page.</p></details>
-    <details><summary>What paper size?</summary><p>US Letter (8.5 × 11 in). It also prints well on A4.</p></details>
-    <details><summary>Is there an answer key?</summary><p>Yes, every scene has a matching answer page with all 15 objects circled.</p></details>
-    <details><summary>How do I get it?</summary><p>Right after checkout you'll receive an email with your download link. Check your spam folder if it doesn't arrive within 10 minutes.</p></details>
-  </section>
 </div>
 
-<div class="sticky">
-  <div><b>$4.97</b><div class="small">1,500 objects</div></div>
-  <a class="btn buy" href="https://pay.hotmart.com/U108778720C?checkoutMode=10">Buy Now</a>
+<div class="strip"><div class="wrap">
+  <div>📄 100 scenes</div><div>🔍 1,500 objects</div><div>👨‍👩‍👧 Ages 8 to 108</div><div>🖨️ Unlimited prints</div>
+</div></div>
+
+<!-- ============ INTRO ============ -->
+<section>
+  <div class="wrap">
+    <div class="feat">
+      <div class="fimg"><img src="mockup.webp" alt="The book with printed seek-and-find pages on a kitchen table" loading="lazy"></div>
+      <div>
+        <h3>Remember hunting for hidden pictures as a kid? This one fights back.</h3>
+        <p>Grab a pencil, pick a page and find the 15 objects hiding in plain sight. The first scenes are friendly. By Level 4, objects are tiny, rotated and tucked inside other things, and the whole family is leaning over the same page.</p>
+        <p>No batteries, no Wi-Fi, no "five more minutes." Just that great <b>"I FOUND IT!"</b> moment, 1,500 times.</p>
+        <a class="cta inline" href="https://pay.hotmart.com/U108778720C?checkoutMode=10">GET ALL 1,500 · $4.97</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="alt">
+  <div class="wrap">
+    <h2 class="center">Everything inside the book</h2>
+    <p class="lead center">Real pages from the PDF you get. What you see is exactly what you print.</p>
+
+    <div class="feat">
+      <div class="fimg"><img src="lp/g3-real-page.jpg" alt="A real scene page with its checklist" loading="lazy"></div>
+      <div>
+        <h3>100 full-page scenes, 15 hidden objects each</h3>
+        <p>Every scene has its own theme (Busy Kitchen, Space Camp, Toy Box and 97 more) and a picture checklist at the bottom, so even younger kids know exactly what to look for.</p>
+        <ul><li>Big US Letter pages (8.5 × 11 in)</li><li>Checkbox list with a picture of each object</li><li>"Time" and "Found __ / 15" boxes to race each other</li></ul>
+      </div>
+    </div>
+
+    <div class="feat rev">
+      <div class="fimg"><img src="lp/g4-levels.jpg" alt="Level 1 scene next to a Level 4 scene" loading="lazy"></div>
+      <div>
+        <h3>4 levels that get seriously hard</h3>
+        <p>25 scenes per level. Each level adds more clutter, smaller objects and sneakier hiding spots.</p>
+        <ul>
+          <li><b style="color:#2e9d5b">Warm-Up</b>: big, friendly objects to build confidence</li>
+          <li><b style="color:#b8870f">Tricky</b>: objects start blending in</li>
+          <li><b style="color:#e46b1f">Expert</b>: rotated, tiny, hiding inside other things</li>
+          <li><b style="color:#c0262d">Impossible</b>: grown-ups, this one is for you</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="feat">
+      <div class="fimg"><img src="lp/g5-answer-key.jpg" alt="Answer key pages with objects circled" loading="lazy"></div>
+      <div>
+        <h3>Full answer key, so nobody stays stuck forever</h3>
+        <p>Every one of the 1,500 objects is circled in the answer key at the back. Peek when you need to, or hide it from the kids (and from yourself).</p>
+      </div>
+    </div>
+
+    <div class="feat rev">
+      <div class="fimg"><img src="lp/g6-print-at-home.jpg" alt="Printed pages fanned out" loading="lazy"></div>
+      <div>
+        <h3>Print tonight. Print again tomorrow.</h3>
+        <p>It's a PDF, so you can print one page or all 100, at home or at any print shop, and reprint whenever a page gets used up. Every kid gets their own copy, so there's no fighting over the book.</p>
+      </div>
+    </div>
+
+    <div class="feat">
+      <div class="fimg"><img src="lp/g7-certificate.jpg" alt="Master Seeker certificate" loading="lazy"></div>
+      <div>
+        <h3>Bonus: the "Master Seeker" certificate</h3>
+        <p>A printable certificate for whoever finds all 1,500 first. Kids love signing it, and it makes a great reason to finish the book.</p>
+        <a class="cta inline" href="https://pay.hotmart.com/U108778720C?checkoutMode=10">GET INSTANT ACCESS · $4.97</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRY IT ============ -->
+<section id="try">
+  <div class="wrap">
+    <div class="try">
+      <div class="tryimg"><img id="tryImg" src="lp/scene1.jpg" alt="Scene 1: Busy Kitchen, a real page from the book" loading="lazy"></div>
+      <div>
+        <span class="eyebrow">Free challenge · Level 1</span>
+        <h2 style="margin-top:10px">Can you find these 5 in 60 seconds?</h2>
+        <p>This is Scene 1, the easiest page in the book.</p>
+        <div class="find"><span>🚜 Tractor</span><span>🍋 Lemon</span><span>🍔 Burger</span><span>🍭 Lollipop</span><span>🍕 Pizza</span></div>
+        <div class="timer" id="timer">1:00</div>
+        <p>
+          <a class="btn2" id="startBtn">▶ Start the timer</a>
+          <a class="btn2" id="revealBtn">Show the answers</a>
+        </p>
+        <p class="note">Want to play it on paper? <a href="lp/free-sample-page.pdf" target="_blank" rel="noopener" data-sample><b>Download this page free</b></a> (with the answers).</p>
+        <a class="cta inline" href="https://pay.hotmart.com/U108778720C?checkoutMode=10">GET THE OTHER 99 · $4.97</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY YOU'LL LOVE IT ============ -->
+<section class="alt">
+  <div class="wrap">
+    <h2 class="center">Why families love seek &amp; find</h2>
+    <p class="lead center">The same puzzle kids have loved for generations, made much, much harder.</p>
+    <div class="cards">
+      <div class="card"><div class="em">📵</div><h4>Real screen-free time</h4><p>Something to hand over at dinner, in the car or in a waiting room instead of a tablet.</p></div>
+      <div class="card"><div class="em">🧠</div><h4>Builds focus and patience</h4><p>Scanning a busy page for one tiny object trains attention to detail, one "found it!" at a time.</p></div>
+      <div class="card"><div class="em">👵</div><h4>Fun across generations</h4><p>Kids, parents and grandparents can all play the same page, and the grown-ups don't always win.</p></div>
+      <div class="card"><div class="em">🏁</div><h4>Easy family races</h4><p>Print one copy per person, start the timer and see who finds all 15 first.</p></div>
+      <div class="card"><div class="em">☕</div><h4>Less than a cup of coffee</h4><p>$4.97 one time for 100 scenes. No subscription, no app, no account.</p></div>
+      <div class="card"><div class="em">🎄</div><h4>Perfect for holiday break</h4><p>Print a stack before the trip, the snow day or the family gathering.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHAT YOU GET ============ -->
+<section>
+  <div class="wrap">
+    <div class="inside">
+      <div>
+        <h2>What you get today</h2>
+        <p class="lead" style="margin-left:0">One download with everything inside, delivered to your email in minutes.</p>
+        <div class="stack">
+          <div class="row"><span>📄 100 printable seek-and-find scenes</span><span>✔ Included</span></div>
+          <div class="row"><span>🔍 1,500 hidden objects with picture checklists</span><span>✔ Included</span></div>
+          <div class="row"><span>📈 4 difficulty levels, 25 scenes each</span><span>✔ Included</span></div>
+          <div class="row"><span>✅ Full answer key, every object circled</span><span>✔ Included</span></div>
+          <div class="row"><span>🏆 "Master Seeker" certificate</span><span>✔ Bonus</span></div>
+          <div class="row"><span>🖨️ Unlimited prints for your family</span><span>✔ Included</span></div>
+          <div class="tot"><span>One-time payment</span><b>$4.97</b></div>
+        </div>
+        <div style="margin-top:18px"><a class="cta" href="https://pay.hotmart.com/U108778720C?checkoutMode=10">GET INSTANT ACCESS <small>· $4.97</small></a></div>
+      </div>
+      <div>
+        <h3 style="font-size:24px;color:var(--navy);margin:0 0 14px">Who it's for</h3>
+        <div class="card" style="margin-bottom:12px"><h4>👨‍👩‍👧 Parents</h4><p>Who want 45 quiet, screen-free minutes at dinner, in the car or before bed.</p></div>
+        <div class="card" style="margin-bottom:12px"><h4>👵 Grandparents</h4><p>Who want something to do <i>together</i> when the grandkids visit.</p></div>
+        <div class="card"><h4>🧩 Puzzle-loving adults</h4><p>Who'd rather unwind with a pencil than another hour of scrolling. Start at Level 4.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMPARE ============ -->
+<section class="alt">
+  <div class="wrap">
+    <h2 class="center">Tonight's choice</h2>
+    <p class="lead center">Another hour on the tablet, or a stack of pages the whole family can play.</p>
+    <table class="cmp">
+      <tr><th></th><th>Tablet / phone</th><th class="us">This book</th></tr>
+      <tr><td>Screen time</td><td>Hours</td><td class="us">Zero</td></tr>
+      <tr><td>Played together as a family</td><td>Rarely</td><td class="us">✅</td></tr>
+      <tr><td>Works in the car, restaurant, waiting room</td><td>✅</td><td class="us">✅</td></tr>
+      <tr><td>Needs Wi-Fi or charging</td><td>Yes</td><td class="us">No</td></tr>
+      <tr><td>Builds focus and patience</td><td>❌</td><td class="us">✅</td></tr>
+      <tr><td>Cost</td><td>Apps &amp; subscriptions</td><td class="us"><b>$4.97 once</b></td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ============ GUARANTEE ============ -->
+<section>
+  <div class="wrap">
+    <div class="guar">
+      <div class="seal"><b>30</b>DAY<br>GUARANTEE</div>
+      <div>
+        <h3 style="margin:0 0 6px;font-size:24px;color:var(--navy)">Find them all, or your money back</h3>
+        <p style="margin:0;color:#33404b">Print it, play it, race your family. If it's not a hit at your house, email us within 30 days and we'll refund every cent. No questions asked.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="alt">
+  <div class="wrap">
+    <h2 class="center">Questions &amp; answers</h2>
+    <div class="faq">
+      <details open><summary>Is this a physical book?</summary><p>No. It's a high-resolution printable PDF delivered instantly by email. You print it at home or at any print shop. A paperback edition is coming soon.</p></details>
+      <details><summary>How do I get it?</summary><p>Right after checkout you'll receive an email with your download link, usually within minutes. If it doesn't arrive in 10 minutes, check your spam or promotions folder.</p></details>
+      <details><summary>What ages is it for?</summary><p>Ages 8 and up. Levels 1–2 are great for younger kids with a little help; Levels 3–4 challenge teens and adults.</p></details>
+      <details><summary>How hard is it really?</summary><p>Scene 1 above is the easiest page. Each level adds more objects to search through and smaller, rotated targets. Most families have fun with Level 1 right away and save Level 4 for the grown-ups.</p></details>
+      <details><summary>Can I print it more than once?</summary><p>Yes. Print as many copies as your own family needs, so siblings can race on the same page.</p></details>
+      <details><summary>Do I need a color printer?</summary><p>No. Every scene is black and white line art, made to print cleanly on any home printer.</p></details>
+      <details><summary>What paper size?</summary><p>US Letter (8.5 × 11 in). It also prints well on A4.</p></details>
+      <details><summary>Is there an answer key?</summary><p>Yes, every scene has a matching answer page with all 15 objects circled.</p></details>
+      <details><summary>Is it a subscription?</summary><p>No. You pay $4.97 once and the PDF is yours.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final">
+  <div class="wrap">
+    <img class="cover" src="lp/cover.jpg" alt="The Hardest Seek & Find Book Ever cover" loading="lazy">
+    <h2>1,500 hidden objects are waiting</h2>
+    <p class="lead">Download now, print tonight and find out who in your family is the real Master Seeker.</p>
+    <a class="cta" href="https://pay.hotmart.com/U108778720C?checkoutMode=10">GET INSTANT ACCESS <small>· $4.97</small></a>
+    <p class="note">⚡ Instant PDF download · 🔒 Secure checkout · 🛡️ 30-day guarantee</p>
+  </div>
+</section>
+
+<div class="sticky" id="sticky">
+  <div><b>$4.97</b><div class="note" style="margin:0">Instant PDF</div></div>
+  <a class="cta" href="https://pay.hotmart.com/U108778720C?checkoutMode=10">GET INSTANT ACCESS</a>
 </div>
 
 <footer>
-  © 2026 Lookout Lane Press · Digital product, no physical item will be shipped ·
+  © 2026 Lookout Lane Press · Digital product: no physical item will be shipped.<br>
   <a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Contact</a><br>
-  This site is not part of, endorsed by or affiliated with Meta, Amazon or any other publisher.
+  This book is independently created and is not affiliated with, endorsed by or sponsored by Meta, Amazon or any other publisher or trademark holder.
 </footer>
 
 <script>
-/* Mini scene (SVG) with 5 hidden objects */
-const SCENE = `
-<svg class="scene" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <rect x="1" y="1" width="398" height="298" rx="6" fill="#fff"/>
-  <!-- sun -->
-  <circle cx="340" cy="52" r="24"/><path d="M340 14v10M340 80v10M302 52h10M368 52h10M313 25l7 7M360 72l7 7M313 79l7-7M360 32l7-7"/>
-  <!-- clouds -->
-  <path d="M40 70c0-14 22-18 28-6 6-12 30-8 28 8 12 2 10 18-2 18H46c-12 0-14-18-6-20z"/>
-  <path d="M190 45c2-12 22-14 26-2 8-8 26-2 22 10 10 4 6 16-4 16h-40c-12 0-12-20-4-24z"/>
-  <!-- hills -->
-  <path d="M0 210c60-40 120-40 180 0s140 30 220-20"/>
-  <!-- house -->
-  <path d="M230 230v-60l45-35 45 35v60z"/><path d="M262 230v-30h26v30"/><rect x="242" y="178" width="18" height="16"/><rect x="292" y="178" width="18" height="16"/>
-  <path d="M292 120v-14h12v24"/>
-  <!-- tree -->
-  <path d="M80 250v-60M70 250h20"/><path d="M80 195c-30 0-40-30-20-42-6-22 22-34 34-18 18-8 34 8 26 26 16 14 4 36-16 34-6 4-16 4-24 0z"/>
-  <!-- fence -->
-  <path d="M120 255h90M120 240h90"/><path d="M125 262v-34M145 262v-34M165 262v-34M185 262v-34M205 262v-34"/>
-  <!-- ground -->
-  <path d="M0 270h400"/><path d="M20 285c10-4 20-4 30 0M300 288c10-4 20-4 30 0M170 290c8-3 16-3 24 0"/>
-  <!-- flowers -->
-  <circle cx="345" cy="255" r="5"/><path d="M345 260v12"/><circle cx="365" cy="258" r="4"/><path d="M365 262v10"/>
-  <!-- HIDDEN: key (in tree) -->
-  <g id="h-key" stroke-width="1.6"><circle cx="70" cy="168" r="4"/><path d="M74 168h14M84 168v4M88 168v3"/></g>
-  <!-- HIDDEN: spoon (fence post) -->
-  <g id="h-spoon" stroke-width="1.6"><ellipse cx="185" cy="232" rx="3" ry="5"/><path d="M185 237v20"/></g>
-  <!-- HIDDEN: balloon (cloud) -->
-  <g id="h-balloon" stroke-width="1.6"><ellipse cx="214" cy="52" rx="5" ry="6"/><path d="M214 58c-2 4 2 6 0 10"/></g>
-  <!-- HIDDEN: pencil (chimney) -->
-  <g id="h-pencil" stroke-width="1.6"><path d="M296 112h4v-14h-4zM296 98l2-5 2 5"/></g>
-  <!-- HIDDEN: fish (hill) -->
-  <g id="h-fish" stroke-width="1.6"><path d="M140 205c6-6 14-6 20 0-6 6-14 6-20 0zM160 205l6-4v8z"/></g>
-  <g id="answers" stroke="#e02424" stroke-width="2.5" style="display:none">
-    <circle cx="78" cy="168" r="14"/><circle cx="185" cy="244" r="15"/><circle cx="214" cy="58" r="13"/><circle cx="298" cy="104" r="13"/><circle cx="153" cy="205" r="15"/>
-  </g>
-</svg>`;
+/* Galeria */
+const thumbs=[...document.querySelectorAll('#thumbs img')], main=document.getElementById('mainImg');
+let cur=0;
+function go(i){cur=(i+thumbs.length)%thumbs.length;main.src=thumbs[cur].src;main.alt=thumbs[cur].alt;thumbs.forEach((t,k)=>t.classList.toggle('on',k===cur));}
+thumbs.forEach((t,i)=>t.addEventListener('click',()=>go(i)));
+document.querySelector('.prev').addEventListener('click',()=>go(cur-1));
+document.querySelector('.next').addEventListener('click',()=>go(cur+1));
+let sx=null;main.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+main.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)go(cur+(dx<0?1:-1));sx=null;});
 
-const COVER = `
-<div class="cover">
-  <div class="imprint">Lookout Lane Press</div>
-  <h2>The Hardest Seek &amp; Find Book Ever</h2>
-  <span class="num">1,500 HIDDEN OBJECTS</span>
-  <div class="sub">100 mind-bending scenes · Ages 8 to 108</div>
-  <svg viewBox="0 0 300 170" fill="none" stroke="#ffcf5c" stroke-width="2.2" stroke-linecap="round">
-    <circle cx="190" cy="80" r="46"/><circle cx="190" cy="80" r="38" stroke-opacity=".4"/>
-    <path d="M222 113l40 42" stroke-width="10"/>
-    <path d="M20 150c30-20 60-20 90 0" stroke="#fff" stroke-opacity=".5"/>
-    <path d="M30 120l10-20 10 20zM60 130l8-14 8 14z" stroke="#fff" stroke-opacity=".5"/>
-    <text x="171" y="92" fill="#ffcf5c" stroke="none" font-size="34" font-family="Georgia">?</text>
-  </svg>
-</div>`;
+/* Desafio: timer + respostas */
+const tryImg=document.getElementById('tryImg'), timerEl=document.getElementById('timer');
+let t=null, left=60, shown=false;
+function fmt(s){return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');}
+document.getElementById('startBtn').addEventListener('click',e=>{e.preventDefault();clearInterval(t);left=60;timerEl.textContent=fmt(left);
+  t=setInterval(()=>{left--;timerEl.textContent=fmt(left);if(left<=0){clearInterval(t);timerEl.textContent="Time's up!";}},1000);});
+document.getElementById('revealBtn').addEventListener('click',e=>{e.preventDefault();shown=!shown;clearInterval(t);
+  tryImg.src=shown?'lp/scene1-answers.jpg':'lp/scene1.jpg';e.target.textContent=shown?'Hide the answers':'Show the answers';});
 
-const LEVELS = `<div style="padding:24px;width:100%">
-  <div style="font-weight:700;margin-bottom:10px">Difficulty curve</div>
-  ${[["Warm-Up","#2e9d5b",25],["Tricky","#d4a017",50],["Expert","#e46b1f",75],["Impossible","#c0262d",100]].map(([n,c,w])=>`<div style="margin:12px 0"><div class="small">${n}</div><div class="bar" style="height:14px"><i style="width:${w}%;background:${c}"></i></div></div>`).join("")}
-  <div class="small" style="margin-top:14px">25 scenes per level · 15 objects per scene</div></div>`;
+/* Evento personalizado no Pixel quando baixam a amostra (não interfere no IC/Purchase da Hotmart) */
+document.querySelectorAll('[data-sample]').forEach(a=>a.addEventListener('click',()=>{try{fbq('trackCustom','FreeSampleDownload');}catch(e){}}));
 
-const stage=document.getElementById('stage');
-const views={
-  cover:`<img class="hero cover-img" src="cover.webp" alt="The Hardest Seek & Find Book Ever cover">`,
-  mockup:`<img class="hero" src="mockup.webp" alt="The book with printed seek-and-find pages on a kitchen table">`,
-  scene:SCENE,levels:LEVELS};
-function show(v){stage.innerHTML=views[v];document.querySelectorAll('.thumb').forEach(t=>t.classList.toggle('on',t.dataset.view===v));}
-document.querySelectorAll('.thumb').forEach(t=>t.addEventListener('click',()=>show(t.dataset.view)));
-show('cover');
-document.getElementById('sceneBig').innerHTML=SCENE;
-document.getElementById('reveal').addEventListener('click',e=>{e.preventDefault();const a=document.querySelector('#sceneBig #answers');a.style.display=a.style.display==='none'?'':'none';});
+/* Barra fixa no celular aparece depois do primeiro botão */
+const firstCta=document.querySelector('.pricebox .cta'), sticky=document.getElementById('sticky');
+new IntersectionObserver(([en])=>sticky.classList.toggle('show',!en.isIntersecting&&en.boundingClientRect.top<0)).observe(firstCta);
 </script>
 </body>
 </html>
