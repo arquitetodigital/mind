@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kit Direitos do Autista · 40 Pedidos Prontos</title>
+<meta name="description" content="40 pedidos prontos para o plano de saúde, a escola, o BPC e a carteirinha CIPTEA. É só preencher e enviar.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;900&family=Archivo+Black&display=swap" rel="stylesheet">
+<!-- ===== CONFIG: links da Wiapy e Pixel ===== -->
+<script>
+window.CFG={
+  checkoutBasico:"https://pay.wiapy.com/6b04f61866e6a24aa85ccbaa",     // Plano Básico (R$ 17,90)
+  checkoutCompleto:"https://pay.wiapy.com/_z9_ix_Q2muv", // Plano Completo (R$ 27,90)
+  checkoutCompletoPopup:"https://pay.wiapy.com/6b04f6d8f0d7875a7df868f1", // Completo do pop-up (R$ 25,90)
+  pixel:"1038495935667524"            // Pixel da Meta (mesmo do NeuroFoco)
+};
+</script>
+<!-- ===== RASTREAMENTO META: Pixel + fbclid/_fbc/_fbp + UTMs ===== -->
+<script>
+(function(){
+  function getCookie(n){var m=document.cookie.match('(?:^|; )'+n+'=([^;]*)');return m?decodeURIComponent(m[1]):null;}
+  function setCookie(n,v,d){document.cookie=n+'='+v+';path=/;max-age='+(d*86400)+';SameSite=Lax';}
+  function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
+  var qs=new URLSearchParams(location.search);
+  // fbclid -> cookie _fbc no formato da Meta (fb.1.<timestamp>.<fbclid>), guardado 90 dias
+  var fbclid=qs.get('fbclid');
+  if(fbclid){
+    var atual=getCookie('_fbc');
+    if(!atual||atual.split('.').slice(3).join('.')!==fbclid){setCookie('_fbc','fb.1.'+Date.now()+'.'+fbclid,90);}
+    ls('kda_fbclid',fbclid);
+  } else { fbclid=ls('kda_fbclid'); }
+  // UTMs e parâmetros de origem (primeiro clique fica guardado para a sessão de compra)
+  var chaves=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','utm_id','src','sck','xcod'],utm={};
+  chaves.forEach(function(k){var v=qs.get(k);if(v)utm[k]=v;});
+  if(Object.keys(utm).length){ls('kda_utm',JSON.stringify(utm));}else{try{utm=JSON.parse(ls('kda_utm')||'{}');}catch(e){utm={};}}
+  window.KDA={utm:utm,fbclid:fbclid,cookie:getCookie,
+    eid:function(n){return n+'.'+Date.now()+'.'+Math.random().toString(36).slice(2,10);},
+    produto:{content_name:'Kit Direitos do Autista',content_category:'Autismo / Direitos',content_type:'product',currency:'BRL'}};
+  if(!window.CFG||!window.CFG.pixel) return;
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init',window.CFG.pixel);
+  fbq('track','PageView');
+  fbq('track','ViewContent',Object.assign({content_ids:['kit-direitos-autista'],value:17.90},KDA.produto));
+})();
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1038495935667524&ev=PageView&noscript=1"/></noscript>
+<style>
+:root{
+  --creme:#fdfcf8;--branco:#ffffff;--azul:#006de2;--azul-esc:#0a3d7a;--vermelho:#ea3c3f;--teal:#008e8e;
+  --amarelo:#f6c919;--lima:#8ee000;--lima-esc:#072a00;--texto:#0b121a;--cinza:#4d5660;--linha:#e9e5da;
+  --raio:22px;--sombra:0 10px 30px rgba(11,18,26,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--creme);color:var(--texto);font-family:Archivo,Arial,Helvetica,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+.wrap{width:100%;max-width:1100px;margin:0 auto;padding:0 18px}
+.narrow{max-width:820px}
+section{padding:64px 0}
+h1,h2,h3{font-family:"Archivo Black",Archivo,"Arial Black",Arial,sans-serif;line-height:1.12;letter-spacing:-.01em}
+h2{font-size:clamp(26px,4.4vw,40px);text-align:center;margin-bottom:18px}
+h3{font-size:20px}
+.sub{color:var(--cinza);text-align:center;max-width:720px;margin:0 auto 34px;font-size:18px}
+.c-azul{color:var(--azul)}.c-verm{color:var(--vermelho)}.c-teal{color:var(--teal)}
+.marca{background:linear-gradient(transparent 58%,rgba(246,201,25,.55) 58%);padding:0 4px}
+
+/* ---------- topo ---------- */
+.topbar{background:var(--vermelho);color:#fff;text-align:center;font-weight:800;font-size:14px;letter-spacing:.06em;padding:11px 14px;text-transform:uppercase;position:relative;overflow:hidden}
+.topbar span{display:inline-flex;align-items:center;gap:10px}
+.topbar .dot{width:9px;height:9px;border-radius:50%;background:#fff;animation:blink 1.2s infinite}
+.topbar:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.25) 50%,transparent 70%);animation:shine 3.5s infinite}
+
+/* ---------- hero ---------- */
+.hero{padding:46px 0 60px;background:radial-gradient(1200px 500px at 50% -10%,rgba(0,109,226,.10),transparent 70%),var(--creme)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.selo-pub{display:inline-block;background:rgba(0,142,142,.1);color:var(--teal);font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:7px 14px;border-radius:99px;margin-bottom:16px}
+.hero h1{font-size:clamp(40px,6.6vw,68px);margin-bottom:14px}
+.hero h1 .k{color:var(--vermelho)}.hero h1 .d{color:var(--azul)}.hero h1 .a{color:var(--teal)}
+.hero h1.prom{font-size:clamp(30px,4.3vw,46px);line-height:1.1}
+.kit-nome{font-family:"Archivo Black",Archivo,"Arial Black",Arial,sans-serif;font-size:clamp(24px,3vw,32px);line-height:1.1;margin:4px 0 10px}
+.kit-nome .k{color:var(--vermelho)}.kit-nome .d{color:var(--azul)}.kit-nome .a{color:var(--teal)}
+.preco-h{margin:10px 0 12px;font-size:16px;color:var(--cinza);text-align:center}.preco-h b{color:var(--azul);font-size:18px}
+.hero .h2{font-family:Archivo,Arial,sans-serif;font-weight:800;font-size:clamp(20px,2.6vw,25px);line-height:1.3;margin-bottom:16px}
+.hero .h2 b{color:var(--azul)}
+.hero p.lead{color:var(--cinza);font-size:18px;margin-bottom:20px}
+.checks{list-style:none;display:grid;gap:10px;margin-bottom:26px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-weight:600}
+.checks li i{color:#fff;background:var(--teal);width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;flex:0 0 24px;margin-top:2px}
+.hero-img{position:relative}
+.hero-img .float{animation:float 5s ease-in-out infinite}
+.hero-img img{border-radius:22px;box-shadow:0 18px 40px rgba(11,18,26,.12)}
+.hero-img:before{content:"";position:absolute;inset:8% 6%;background:radial-gradient(circle,rgba(246,201,25,.45),transparent 65%);filter:blur(20px);z-index:-1}
+.mini-garantia{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;color:var(--cinza);font-size:14px;font-weight:600}
+.mini-garantia i{color:var(--teal);margin-right:6px}
+
+/* ---------- botões ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--lima);color:var(--lima-esc);font-family:"Archivo Black",Archivo,Arial,sans-serif;font-size:clamp(16px,2.2vw,19px);text-transform:uppercase;letter-spacing:.02em;text-decoration:none;padding:20px 34px;border-radius:var(--raio);box-shadow:0 8px 0 #5fa000,0 14px 30px rgba(142,224,0,.35);transition:transform .15s,box-shadow .15s;animation:pulse-soft 2s infinite ease-in-out;position:relative;overflow:hidden;text-align:center;max-width:100%}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(5px);box-shadow:0 3px 0 #5fa000}
+.btn:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:sweep 2.8s infinite}
+.btn.full{width:100%}
+.btn.sec{background:#fff;color:var(--azul);border:3px solid var(--azul);box-shadow:0 6px 0 var(--azul-esc);animation:none}
+.cta{text-align:center;margin-top:34px}
+
+.seg{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:18px}
+.seg-pill{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--linha);box-shadow:0 4px 14px rgba(11,18,26,.06);padding:10px 20px;border-radius:99px;font-weight:900;font-size:14px;letter-spacing:.05em;text-transform:uppercase;color:var(--texto)}
+.seg-pill i{color:var(--teal)}
+.seg p{display:flex;gap:10px;max-width:520px;color:var(--cinza);font-size:15px;line-height:1.55;text-align:left}
+.seg p i{color:var(--azul);margin-top:4px}
+.seg p b{color:var(--texto)}
+.cta-h .seg{align-items:flex-start}
+.seg-card{margin-top:14px}.seg-card .seg-pill{font-size:12px;padding:8px 14px}.seg-card p{font-size:13.5px}
+.plat,.seg p b.plat{color:#00a650}
+@media (max-width:600px){.cta-h .seg{align-items:center}.seg-pill{font-size:12.5px}}
+/* ---------- entrega ---------- */
+.entrega{background:var(--azul);color:#fff;padding:26px 0}
+.entrega h2{font-size:clamp(19px,2.8vw,26px);margin:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px}
+.entrega i{font-size:1.25em}
+.entrega .wa{color:#25d366;background:#fff;border-radius:50%;width:38px;height:38px;display:inline-grid;place-items:center}
+.entrega .em{color:var(--vermelho);background:#fff;border-radius:50%;width:38px;height:38px;display:inline-grid;place-items:center;font-size:1em}
+
+/* ---------- vitrine (slider) ---------- */
+.slider{position:relative}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding:8px 4px 22px;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 calc((100% - 36px)/3);scroll-snap-align:start;background:#fff;border-radius:18px;box-shadow:var(--sombra);overflow:hidden;border:1px solid var(--linha)}
+.slide .cap{padding:12px 16px;font-weight:700;font-size:15px;border-top:1px solid var(--linha)}
+.slide .cap small{display:block;color:var(--teal);font-weight:800;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.arw{position:absolute;top:42%;width:46px;height:46px;border-radius:50%;border:0;background:#fff;box-shadow:var(--sombra);color:var(--azul);font-size:18px;cursor:pointer;z-index:2;transition:transform .2s}
+.arw:hover{transform:scale(1.08)}
+.arw.l{left:-8px}.arw.r{right:-8px}
+.dots{display:flex;justify-content:center;gap:8px}
+.dots b{width:9px;height:9px;border-radius:50%;background:#cfd6de;transition:all .3s}
+.dots b.on{background:var(--azul);width:26px;border-radius:9px}
+
+/* ---------- características ---------- */
+.carac{background:#fff}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--creme);border:1px solid var(--linha);border-radius:20px;padding:26px 20px;text-align:center;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--sombra)}
+.ico{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;margin:0 auto 14px;font-size:26px;color:#fff}
+.i1{background:var(--azul)}.i2{background:var(--vermelho)}.i3{background:var(--teal)}.i4{background:var(--amarelo);color:var(--texto)}
+.card p{color:var(--cinza);font-size:15.5px;margin-top:6px}
+.nota{text-align:center;font-weight:800;color:var(--teal);margin-top:26px;font-size:18px}
+
+/* ---------- benefícios ---------- */
+.benef{background:linear-gradient(180deg,var(--creme),#eef5ff)}
+.lista-b{list-style:none;max-width:680px;margin:0 auto;display:grid;gap:12px}
+.lista-b li{background:#fff;border-radius:16px;padding:16px 18px;display:flex;gap:14px;align-items:center;font-weight:700;box-shadow:0 4px 14px rgba(11,18,26,.05);border-left:5px solid var(--teal)}
+.lista-b li i{color:var(--teal);font-size:20px}
+
+/* marquee */
+.marquee{overflow:hidden;margin-top:44px;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq{display:flex;gap:18px;width:max-content;animation:mq 34s linear infinite}
+.marquee:hover .mq{animation-play-state:paused}
+.mq img,.mq .ph{width:300px;height:220px;object-fit:cover;border-radius:18px;flex:0 0 300px}
+
+/* ---------- dor ---------- */
+.dor{background:var(--azul-esc);color:#fff;text-align:center;position:relative;overflow:hidden}
+.dor:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(234,60,63,.22);filter:blur(60px);top:-200px;left:-120px}
+.dor:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(0,142,142,.25);filter:blur(60px);bottom:-240px;right:-120px}
+.dor .wrap{position:relative;z-index:1}
+.dor h2{max-width:860px;margin:0 auto 10px}
+.dor p{opacity:.85;max-width:640px;margin:0 auto}
+
+/* ---------- ideal ---------- */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ideal .it{background:#fff;border-radius:20px;padding:24px;box-shadow:var(--sombra);display:flex;gap:14px;align-items:flex-start;transition:transform .25s}
+.ideal .it:hover{transform:translateY(-5px)}
+.ideal .it i{flex:0 0 34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--lima);color:var(--lima-esc)}
+.ideal .it p{color:var(--cinza);font-size:15.5px;margin-top:6px}
+
+/* ---------- recebe ---------- */
+.recebe{background:#fff}
+.tag{display:inline-block;background:var(--vermelho);color:#fff;font-family:"Archivo Black",Arial,sans-serif;font-size:15px;padding:8px 18px;border-radius:99px;letter-spacing:.05em}
+.recebe-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center;margin-top:10px}
+.recebe-grid img{border-radius:22px;box-shadow:0 18px 40px rgba(11,18,26,.12)}
+.pastas{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+.pasta{border-radius:16px;padding:16px;color:#fff}
+.pasta b{font-family:"Archivo Black",Arial,sans-serif;font-size:30px;display:block;line-height:1}
+.pasta span{font-weight:700;font-size:14.5px}
+.p1{background:var(--azul)}.p2{background:var(--vermelho)}.p3{background:var(--teal)}.p4{background:var(--amarelo);color:var(--texto)}
+.lista-r{list-style:none;display:grid;gap:9px}
+.lista-r li{display:flex;gap:10px;font-weight:600}
+.lista-r li i{color:var(--teal);margin-top:4px}
+
+/* ---------- bônus ---------- */
+.bonus{background:linear-gradient(180deg,#fff8dc,var(--creme))}
+.bonus-head{text-align:center;margin-bottom:34px}
+.bonus-head .k1{font-family:"Archivo Black",Arial,sans-serif;color:var(--vermelho);font-size:clamp(20px,3vw,28px)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.bn{background:#fff;border-radius:22px;overflow:hidden;box-shadow:var(--sombra);display:flex;flex-direction:column;transition:transform .25s}
+.bn:hover{transform:translateY(-6px)}
+.bn .num{background:var(--azul);color:#fff;font-family:"Archivo Black",Arial,sans-serif;text-align:center;padding:10px;letter-spacing:.1em}
+.bn:nth-child(2) .num{background:var(--teal)}.bn:nth-child(3) .num{background:var(--vermelho)}.bn:nth-child(4) .num{background:var(--amarelo);color:var(--texto)}
+.bn .bimg img,.bn .bimg .ph{width:100%;aspect-ratio:16/10;object-fit:cover}
+.bn .bd{padding:20px 22px 24px;flex:1;display:flex;flex-direction:column}
+.bn .bd p{color:var(--cinza);margin:6px 0 10px}
+.bn ul{list-style:none;display:grid;gap:6px;margin-bottom:16px}
+.bn ul li{display:flex;gap:9px;font-weight:600;font-size:15.5px}
+.bn ul li i{color:var(--teal);margin-top:4px}
+.valor{margin-top:auto;font-family:"Archivo Black",Arial,sans-serif;text-align:center;background:rgba(142,224,0,.18);border-radius:12px;padding:10px}
+.valor s{color:var(--vermelho);margin-right:6px}
+
+/* ---------- planos ---------- */
+.planos{background:var(--azul-esc);color:#fff}
+.planos h2{color:#fff}
+.planos .lanc{text-align:center;margin-bottom:30px}
+.planos .lanc span{background:var(--amarelo);color:var(--texto);font-weight:900;padding:8px 18px;border-radius:99px;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.pgrid{display:grid;grid-template-columns:1fr 1.12fr;gap:26px;align-items:center;max-width:920px;margin:0 auto}
+.plano{background:#fff;color:var(--texto);border-radius:26px;padding:30px 26px;text-align:center;position:relative}
+.plano h3{font-size:24px;margin-bottom:12px}
+.plano .pimg img,.plano .pimg .ph{width:100%;max-width:300px;margin:0 auto 16px;aspect-ratio:4/3;object-fit:contain}
+.plano ul{list-style:none;text-align:left;display:grid;gap:8px;margin:0 0 18px}
+.plano ul li{display:flex;gap:10px;font-weight:600;font-size:15.5px}
+.plano ul li i{color:var(--teal);margin-top:4px}
+.plano ul li.bon i{color:var(--vermelho)}
+.de{color:var(--cinza)}.de s{color:var(--vermelho)}
+.preco{font-family:"Archivo Black",Arial,sans-serif;font-size:58px;line-height:1;margin:6px 0;color:var(--azul)}
+.preco small{font-size:24px;vertical-align:top;margin-right:4px}
+.parc{color:var(--cinza);font-size:14.5px;margin-bottom:8px}
+.eco{display:inline-block;background:rgba(0,142,142,.12);color:var(--teal);font-weight:800;padding:6px 14px;border-radius:99px;font-size:14px;margin-bottom:18px}
+.plano.top{border:4px solid var(--lima);box-shadow:0 0 0 8px rgba(142,224,0,.18),0 30px 60px rgba(0,0,0,.35);transform:scale(1.02)}
+.ribbon{position:absolute;top:-18px;left:50%;transform:translateX(-50%);background:var(--vermelho);color:#fff;font-family:"Archivo Black",Arial,sans-serif;padding:8px 20px;border-radius:99px;font-size:14px;white-space:nowrap;animation:pulse-soft 1.6s infinite}
+.dobro{display:inline-block;background:var(--amarelo);color:var(--texto);font-weight:900;padding:5px 14px;border-radius:99px;font-size:14px;margin-bottom:12px}
+.pagto{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:14px;font-size:13px;color:var(--cinza);font-weight:700}
+.pagto span{display:inline-flex;align-items:center;gap:6px;background:var(--creme);border:1px solid var(--linha);padding:5px 10px;border-radius:8px}
+.seguro{text-align:center;margin-top:26px;opacity:.85;font-size:14.5px}
+
+/* ---------- pop-up do Básico (upsell para o Completo por R$ 25,90) ---------- */
+.pop{position:fixed;inset:0;z-index:90;background:rgba(11,18,26,.72);display:grid;place-items:center;padding:18px;animation:fadein .25s ease}
+.pop[hidden]{display:none}
+.pop-box{background:#fff;border-radius:26px;max-width:460px;width:100%;padding:34px 24px 24px;text-align:center;position:relative;display:flex;flex-direction:column;gap:12px;box-shadow:0 30px 80px rgba(0,0,0,.35);border:4px solid var(--lima);animation:popin .35s cubic-bezier(.2,1.3,.4,1)}
+.pop-x{position:absolute;top:8px;right:14px;background:none;border:0;font-size:30px;line-height:1;color:var(--cinza);cursor:pointer}
+.pop-tag{align-self:center;background:var(--vermelho);color:#fff;font-family:"Archivo Black",Arial,sans-serif;font-size:12.5px;letter-spacing:.06em;padding:7px 16px;border-radius:99px;animation:pulse-soft 1.6s infinite}
+.pop-box h3{font-size:26px;line-height:1.15}.pop-box h3 em{font-style:normal;color:var(--azul)}
+.pop-box p{color:var(--cinza);font-size:15.5px}.pop-box p b{color:var(--texto)}
+.pop-preco{font-family:"Archivo Black",Arial,sans-serif;font-size:50px;line-height:1;color:var(--azul)}
+.pop-preco s{font-size:20px;color:var(--vermelho);margin-right:6px}
+.pop-box .btn{width:100%;font-size:16px;padding:18px 14px}
+.pop-no{color:var(--cinza);font-weight:700;font-size:14px;text-decoration:underline;margin-top:2px}
+@keyframes popin{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+/* ---------- âncora ---------- */
+.ancora{padding:40px 0;background:#fff}
+.ancora .box{display:flex;gap:18px;align-items:center;justify-content:center;max-width:820px;margin:0 auto;background:var(--creme);border:2px dashed var(--teal);border-radius:22px;padding:24px}
+.ancora i{font-size:34px;color:var(--teal)}
+.ancora h3{font-size:clamp(19px,2.6vw,24px)}
+.ancora p{color:var(--cinza)}
+
+/* ---------- depoimentos ---------- */
+.depo{background:linear-gradient(180deg,#fff,var(--creme));padding:64px 0}
+.depo-head{text-align:center;margin-bottom:38px}
+.depo-head .k1{font-family:"Archivo Black",Arial,sans-serif;color:var(--vermelho);font-size:clamp(20px,3vw,28px);margin-bottom:8px;letter-spacing:.02em}
+.depo-head h2{margin-bottom:12px}
+.depo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:980px;margin:0 auto}
+.depo-card{background:#fff;border-radius:var(--raio);border:1px solid var(--linha);box-shadow:var(--sombra);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease}
+.depo-card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(11,18,26,.12)}
+.depo-badge{background:linear-gradient(180deg,#f8fbff,#eef5fc);border-bottom:1px solid var(--linha);padding:13px 20px;display:flex;align-items:center;justify-content:space-between;font-size:14.5px;font-weight:800;color:var(--azul-esc)}
+.depo-badge span{display:inline-flex;align-items:center;gap:8px}
+.depo-badge span i{color:var(--azul)}
+.depo-badge .stars{color:#f59e0b;font-size:13px;letter-spacing:2px}
+.depo-img{background:#f8f9fa;padding:16px 18px;display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--linha)}
+.depo-img img{width:100%;max-width:440px;height:auto;border-radius:12px;display:block;box-shadow:0 4px 14px rgba(10,61,122,.08);border:1px solid var(--linha);background:#fff}
+.depo-caption{padding:18px 20px 22px;background:#fff;flex:1;display:flex;flex-direction:column;justify-content:center}
+.depo-caption .quote{font-size:15px;color:var(--texto);line-height:1.55;margin:0 0 10px;font-weight:600}
+.depo-caption .quote mark{background:rgba(246,201,25,.3);color:var(--texto);padding:1px 5px;border-radius:4px}
+.depo-caption .author{font-size:13px;color:var(--cinza);display:flex;align-items:center;gap:6px;margin:0;font-weight:600}
+.depo-caption .author i{color:var(--teal)}
+
+/* ---------- garantia ---------- */
+.garantia .gbox{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:center;background:#fff;border-radius:28px;padding:40px;box-shadow:var(--sombra)}
+.garantia .selo svg{width:100%;height:auto;animation:spin-soft 14s ease-in-out infinite}
+.garantia h2{text-align:left}
+.garantia p{color:var(--cinza);margin-bottom:12px}
+.garantia p b{color:var(--texto)}
+
+/* ---------- acesso ---------- */
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:p}
+.passo{background:#fff;border-radius:20px;padding:26px 20px;text-align:center;box-shadow:var(--sombra);position:relative}
+.passo:before{counter-increment:p;content:counter(p);position:absolute;top:-14px;left:50%;transform:translateX(-50%);width:30px;height:30px;border-radius:50%;background:var(--vermelho);color:#fff;font-weight:900;display:grid;place-items:center;font-size:15px}
+.passo i{font-size:30px;color:var(--azul);margin:8px 0 12px}
+.passo p{color:var(--cinza);font-size:15px;margin-top:6px}
+
+/* ---------- FAQ ---------- */
+.faq details{background:#fff;border-radius:16px;margin-bottom:12px;box-shadow:0 4px 14px rgba(11,18,26,.05);overflow:hidden;border:1px solid var(--linha)}
+.faq summary{list-style:none;cursor:pointer;padding:18px 54px 18px 20px;font-weight:800;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--azul);color:#fff;display:grid;place-items:center;font-size:20px;transition:transform .3s}
+.faq details[open] summary:after{transform:translateY(-50%) rotate(45deg);background:var(--vermelho)}
+.faq .ans{padding:0 20px 18px;color:var(--cinza)}
+
+/* ---------- rodapé ---------- */
+footer{background:var(--texto);color:#aab3bd;font-size:13px;text-align:center;padding:34px 0}
+footer p{max-width:820px;margin:0 auto 8px}
+
+/* ---------- placeholder de imagem ---------- */
+.ph{display:grid;place-items:center;text-align:center;background:repeating-linear-gradient(45deg,#eef3f9,#eef3f9 12px,#e4ebf4 12px,#e4ebf4 24px);color:var(--azul);font-weight:800;font-size:14px;padding:16px;border-radius:inherit;min-height:160px;width:100%}
+.ph small{display:block;color:var(--cinza);font-weight:600}
+
+/* ---------- reveal ---------- */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}.js .hero .rv{opacity:1;transform:none}
+.js .rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+
+/* ---------- barra fixa celular ---------- */
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(253,252,248,.96);backdrop-filter:blur(8px);border-top:1px solid var(--linha);padding:10px 14px;display:none;z-index:50;transform:translateY(110%);transition:transform .35s}
+.sticky.show{transform:none}
+.sticky .btn{width:100%;padding:15px 18px;font-size:15px;animation:none}
+
+/* ---------- animações ---------- */
+@keyframes pulse-soft{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes shine{0%{transform:translateX(-100%)}60%,100%{transform:translateX(100%)}}
+@keyframes sweep{0%{transform:translateX(0) skewX(-20deg)}55%,100%{transform:translateX(475%) skewX(-20deg)}}
+@keyframes spin-soft{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(6deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* ---------- responsivo ---------- */
+@media (max-width:900px){
+  .hero-grid{display:flex;flex-direction:column}
+  .hero-grid > div:first-child{display:contents}
+  .selo-pub-w{order:1}
+  .kit-nome{order:1}
+  .hero h1{order:2}
+  .hero .h2{order:3}
+  .hero-img{order:4;max-width:480px;margin:16px auto 24px}
+  .hero p.lead{order:5}
+  .hero .checks{order:6}
+  .hero .cta-h{order:7}
+  .hero .mini-garantia{order:8}
+  .recebe-grid,.pgrid{grid-template-columns:1fr}
+  .depo-grid{grid-template-columns:1fr;gap:20px}
+  .grid4,.passos{grid-template-columns:1fr 1fr}
+  .grid3{grid-template-columns:1fr 1fr}
+  .slide{flex-basis:calc((100% - 18px)/2)}
+  .plano.top{transform:none;order:-1}
+  .garantia .gbox{grid-template-columns:1fr;text-align:center;padding:30px 22px}
+  .garantia .selo{max-width:220px;margin:0 auto}
+  .garantia h2{text-align:center}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  section{padding:48px 0}
+  .wrap{padding:0 16px}
+  .hero{padding-top:28px}
+  .hero h1,.hero .h2,.hero p.lead,.hero .selo-pub-w{text-align:center}
+  .hero .cta-h{text-align:center}
+  .grid4,.grid3,.grid2,.passos{grid-template-columns:1fr}
+  .passos{gap:26px}
+  .slide{flex-basis:84%}
+  .arw{display:none}
+  .btn{padding:18px 20px;width:100%}
+  .mq img,.mq .ph{width:230px;height:170px;flex-basis:230px}
+  .ancora .box{flex-direction:column;text-align:center}
+  .preco{font-size:50px}
+  .sticky{display:block}
+  body{padding-bottom:76px}
+}
+.fa-solid,.fa-regular,.fa-brands{display:inline-block;font-style:normal;line-height:1}.fai{height:1em;vertical-align:-.125em;fill:currentColor;overflow:visible}</style>
+</head>
+<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="fa-brands-pix" viewBox="0 0 512 512"><path d="M242.4 292.5C247.8 287.1 257.1 287.1 262.5 292.5L339.5 369.5C353.7 383.7 372.6 391.5 392.6 391.5H407.7L310.6 488.6C280.3 518.1 231.1 518.1 200.8 488.6L103.3 391.2H112.6C132.6 391.2 151.5 383.4 165.7 369.2L242.4 292.5zM262.5 218.9C256.1 224.4 247.9 224.5 242.4 218.9L165.7 142.2C151.5 127.1 132.6 120.2 112.6 120.2H103.3L200.7 22.76C231.1-7.586 280.3-7.586 310.6 22.76L407.8 119.9H392.6C372.6 119.9 353.7 127.7 339.5 141.9L262.5 218.9zM112.6 142.7C126.4 142.7 139.1 148.3 149.7 158.1L226.4 234.8C233.6 241.1 243 245.6 252.5 245.6C261.9 245.6 271.3 241.1 278.5 234.8L355.5 157.8C365.3 148.1 378.8 142.5 392.6 142.5H430.3L488.6 200.8C518.9 231.1 518.9 280.3 488.6 310.6L430.3 368.9H392.6C378.8 368.9 365.3 363.3 355.5 353.5L278.5 276.5C264.6 262.6 240.3 262.6 226.4 276.6L149.7 353.2C139.1 363 126.4 368.6 112.6 368.6H80.78L22.76 310.6C-7.586 280.3-7.586 231.1 22.76 200.8L80.78 142.7H112.6z"/></symbol><symbol id="fa-brands-whatsapp" viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></symbol><symbol id="fa-regular-envelope" viewBox="0 0 512 512"><path d="M64 112c-8.8 0-16 7.2-16 16v22.1L220.5 291.7c20.7 17 50.4 17 71.1 0L464 150.1V128c0-8.8-7.2-16-16-16H64zM48 212.2V384c0 8.8 7.2 16 16 16H448c8.8 0 16-7.2 16-16V212.2L322 328.8c-38.4 31.5-93.7 31.5-132 0L48 212.2zM0 128C0 92.7 28.7 64 64 64H448c35.3 0 64 28.7 64 64V384c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V128z"/></symbol><symbol id="fa-regular-image" viewBox="0 0 512 512"><path d="M448 80c8.8 0 16 7.2 16 16V415.8l-5-6.5-136-176c-4.5-5.9-11.6-9.3-19-9.3s-14.4 3.4-19 9.3L202 340.7l-30.5-42.7C167 291.7 159.8 288 152 288s-15 3.7-19.5 10.1l-80 112L48 416.3l0-.3V96c0-8.8 7.2-16 16-16H448zM64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64zm80 192a48 48 0 1 0 0-96 48 48 0 1 0 0 96z"/></symbol><symbol id="fa-solid-arrow-right" viewBox="0 0 448 512"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></symbol><symbol id="fa-solid-bolt" viewBox="0 0 448 512"><path d="M349.4 44.6c5.9-13.7 1.5-29.7-10.6-38.5s-28.6-8-39.9 1.8l-256 224c-10 8.8-13.6 22.9-8.9 35.3S50.7 288 64 288H175.5L98.6 467.4c-5.9 13.7-1.5 29.7 10.6 38.5s28.6 8 39.9-1.8l256-224c10-8.8 13.6-22.9 8.9-35.3s-16.6-20.7-30-20.7H272.5L349.4 44.6z"/></symbol><symbol id="fa-solid-cart-shopping" viewBox="0 0 576 512"><path d="M0 24C0 10.7 10.7 0 24 0H69.5c22 0 41.5 12.8 50.6 32h411c26.3 0 45.5 25 38.6 50.4l-41 152.3c-8.5 31.4-37 53.3-69.5 53.3H170.7l5.4 28.5c2.2 11.3 12.1 19.5 23.6 19.5H488c13.3 0 24 10.7 24 24s-10.7 24-24 24H199.7c-34.6 0-64.3-24.6-70.7-58.5L77.4 54.5c-.7-3.8-4-6.5-7.9-6.5H24C10.7 48 0 37.3 0 24zM128 464a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm336-48a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"/></symbol><symbol id="fa-solid-check" viewBox="0 0 448 512"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></symbol><symbol id="fa-solid-chevron-left" viewBox="0 0 320 512"><path d="M9.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l192 192c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256 246.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-192 192z"/></symbol><symbol id="fa-solid-chevron-right" viewBox="0 0 320 512"><path d="M310.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L242.7 256 73.4 86.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z"/></symbol><symbol id="fa-solid-circle-check" viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z"/></symbol><symbol id="fa-solid-credit-card" viewBox="0 0 576 512"><path d="M64 32C28.7 32 0 60.7 0 96v32H576V96c0-35.3-28.7-64-64-64H64zM576 224H0V416c0 35.3 28.7 64 64 64H512c35.3 0 64-28.7 64-64V224zM112 352h64c8.8 0 16 7.2 16 16s-7.2 16-16 16H112c-8.8 0-16-7.2-16-16s7.2-16 16-16zm112 16c0-8.8 7.2-16 16-16H368c8.8 0 16 7.2 16 16s-7.2 16-16 16H240c-8.8 0-16-7.2-16-16z"/></symbol><symbol id="fa-solid-download" viewBox="0 0 512 512"><path d="M288 32c0-17.7-14.3-32-32-32s-32 14.3-32 32V274.7l-73.4-73.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l128 128c12.5 12.5 32.8 12.5 45.3 0l128-128c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L288 274.7V32zM64 352c-35.3 0-64 28.7-64 64v32c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V416c0-35.3-28.7-64-64-64H346.5l-45.3 45.3c-25 25-65.5 25-90.5 0L165.5 352H64zm368 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z"/></symbol><symbol id="fa-solid-envelope" viewBox="0 0 512 512"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></symbol><symbol id="fa-solid-file-medical" viewBox="0 0 384 512"><path d="M64 0C28.7 0 0 28.7 0 64V448c0 35.3 28.7 64 64 64H320c35.3 0 64-28.7 64-64V160H256c-17.7 0-32-14.3-32-32V0H64zM256 0V128H384L256 0zM160 240c0-8.8 7.2-16 16-16h32c8.8 0 16 7.2 16 16v48h48c8.8 0 16 7.2 16 16v32c0 8.8-7.2 16-16 16H224v48c0 8.8-7.2 16-16 16H176c-8.8 0-16-7.2-16-16V352H112c-8.8 0-16-7.2-16-16V304c0-8.8 7.2-16 16-16h48V240z"/></symbol><symbol id="fa-solid-file-signature" viewBox="0 0 576 512"><path d="M64 0C28.7 0 0 28.7 0 64V448c0 35.3 28.7 64 64 64H320c35.3 0 64-28.7 64-64V428.7c-2.7 1.1-5.4 2-8.2 2.7l-60.1 15c-3 .7-6 1.2-9 1.4c-.9 .1-1.8 .2-2.7 .2H240c-6.1 0-11.6-3.4-14.3-8.8l-8.8-17.7c-1.7-3.4-5.1-5.5-8.8-5.5s-7.2 2.1-8.8 5.5l-8.8 17.7c-2.9 5.9-9.2 9.4-15.7 8.8s-12.1-5.1-13.9-11.3L144 381l-9.8 32.8c-6.1 20.3-24.8 34.2-46 34.2H80c-8.8 0-16-7.2-16-16s7.2-16 16-16h8.2c7.1 0 13.3-4.6 15.3-11.4l14.9-49.5c3.4-11.3 13.8-19.1 25.6-19.1s22.2 7.8 25.6 19.1l11.6 38.6c7.4-6.2 16.8-9.7 26.8-9.7c15.9 0 30.4 9 37.5 23.2l4.4 8.8h8.9c-3.1-8.8-3.7-18.4-1.4-27.8l15-60.1c2.8-11.3 8.6-21.5 16.8-29.7L384 203.6V160H256c-17.7 0-32-14.3-32-32V0H64zM256 0V128H384L256 0zM549.8 139.7c-15.6-15.6-40.9-15.6-56.6 0l-29.4 29.4 71 71 29.4-29.4c15.6-15.6 15.6-40.9 0-56.6l-14.4-14.4zM311.9 321c-4.1 4.1-7 9.2-8.4 14.9l-15 60.1c-1.4 5.5 .2 11.2 4.2 15.2s9.7 5.6 15.2 4.2l60.1-15c5.6-1.4 10.8-4.3 14.9-8.4L512.1 262.7l-71-71L311.9 321z"/></symbol><symbol id="fa-solid-folder-open" viewBox="0 0 576 512"><path d="M88.7 223.8L0 375.8V96C0 60.7 28.7 32 64 32H181.5c17 0 33.3 6.7 45.3 18.7l26.5 26.5c12 12 28.3 18.7 45.3 18.7H416c35.3 0 64 28.7 64 64v32H144c-22.8 0-43.8 12.1-55.3 31.8zm27.6 16.1C122.1 230 132.6 224 144 224H544c11.5 0 22 6.1 27.7 16.1s5.7 22.2-.1 32.1l-112 192C453.9 474 443.4 480 432 480H32c-11.5 0-22-6.1-27.7-16.1s-5.7-22.2 .1-32.1l112-192z"/></symbol><symbol id="fa-solid-folder-tree" viewBox="0 0 576 512"><path d="M64 32C64 14.3 49.7 0 32 0S0 14.3 0 32v96V384c0 35.3 28.7 64 64 64H256V384H64V160H256V96H64V32zM288 192c0 17.7 14.3 32 32 32H544c17.7 0 32-14.3 32-32V64c0-17.7-14.3-32-32-32H445.3c-8.5 0-16.6-3.4-22.6-9.4L409.4 9.4c-6-6-14.1-9.4-22.6-9.4H320c-17.7 0-32 14.3-32 32V192zm0 288c0 17.7 14.3 32 32 32H544c17.7 0 32-14.3 32-32V352c0-17.7-14.3-32-32-32H445.3c-8.5 0-16.6-3.4-22.6-9.4l-13.3-13.3c-6-6-14.1-9.4-22.6-9.4H320c-17.7 0-32 14.3-32 32V480z"/></symbol><symbol id="fa-solid-gift" viewBox="0 0 512 512"><path d="M190.5 68.8L225.3 128H224 152c-22.1 0-40-17.9-40-40s17.9-40 40-40h2.2c14.9 0 28.8 7.9 36.3 20.8zM64 88c0 14.4 3.5 28 9.6 40H32c-17.7 0-32 14.3-32 32v64c0 17.7 14.3 32 32 32H480c17.7 0 32-14.3 32-32V160c0-17.7-14.3-32-32-32H438.4c6.1-12 9.6-25.6 9.6-40c0-48.6-39.4-88-88-88h-2.2c-31.9 0-61.5 16.9-77.7 44.4L256 85.5l-24.1-41C215.7 16.9 186.1 0 154.2 0H152C103.4 0 64 39.4 64 88zm336 0c0 22.1-17.9 40-40 40H288h-1.3l34.8-59.2C329.1 55.9 342.9 48 357.8 48H360c22.1 0 40 17.9 40 40zM32 288V464c0 26.5 21.5 48 48 48H224V288H32zM288 512H432c26.5 0 48-21.5 48-48V288H288V512z"/></symbol><symbol id="fa-solid-id-card" viewBox="0 0 576 512"><path d="M0 96l576 0c0-35.3-28.7-64-64-64H64C28.7 32 0 60.7 0 96zm0 32V416c0 35.3 28.7 64 64 64H512c35.3 0 64-28.7 64-64V128H0zM64 405.3c0-29.5 23.9-53.3 53.3-53.3H234.7c29.5 0 53.3 23.9 53.3 53.3c0 5.9-4.8 10.7-10.7 10.7H74.7c-5.9 0-10.7-4.8-10.7-10.7zM176 192a64 64 0 1 1 0 128 64 64 0 1 1 0-128zm176 16c0-8.8 7.2-16 16-16H496c8.8 0 16 7.2 16 16s-7.2 16-16 16H368c-8.8 0-16-7.2-16-16zm0 64c0-8.8 7.2-16 16-16H496c8.8 0 16 7.2 16 16s-7.2 16-16 16H368c-8.8 0-16-7.2-16-16zm0 64c0-8.8 7.2-16 16-16H496c8.8 0 16 7.2 16 16s-7.2 16-16 16H368c-8.8 0-16-7.2-16-16z"/></symbol><symbol id="fa-solid-lock" viewBox="0 0 448 512"><path d="M144 144v48H304V144c0-44.2-35.8-80-80-80s-80 35.8-80 80zM80 192V144C80 64.5 144.5 0 224 0s144 64.5 144 144v48h16c35.3 0 64 28.7 64 64V448c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V256c0-35.3 28.7-64 64-64H80z"/></symbol><symbol id="fa-solid-mobile-screen" viewBox="0 0 384 512"><path d="M16 64C16 28.7 44.7 0 80 0H304c35.3 0 64 28.7 64 64V448c0 35.3-28.7 64-64 64H80c-35.3 0-64-28.7-64-64V64zM144 448c0 8.8 7.2 16 16 16h64c8.8 0 16-7.2 16-16s-7.2-16-16-16H160c-8.8 0-16 7.2-16 16zM304 64H80V384H304V64z"/></symbol><symbol id="fa-solid-paper-plane" viewBox="0 0 512 512"><path d="M498.1 5.6c10.1 7 15.4 19.1 13.5 31.2l-64 416c-1.5 9.7-7.4 18.2-16 23s-18.9 5.4-28 1.6L284 427.7l-68.5 74.1c-8.9 9.7-22.9 12.9-35.2 8.1S160 493.2 160 480V396.4c0-4 1.5-7.8 4.2-10.7L331.8 202.8c5.8-6.3 5.6-16-.4-22s-15.7-6.4-22-.7L106 360.8 17.7 316.6C7.1 311.3 .3 300.7 0 288.9s5.9-22.8 16.1-28.7l448-256c10.7-6.1 23.9-5.5 34 1.4z"/></symbol><symbol id="fa-solid-puzzle-piece" viewBox="0 0 512 512"><path d="M192 104.8c0-9.2-5.8-17.3-13.2-22.8C167.2 73.3 160 61.3 160 48c0-26.5 28.7-48 64-48s64 21.5 64 48c0 13.3-7.2 25.3-18.8 34c-7.4 5.5-13.2 13.6-13.2 22.8c0 12.8 10.4 23.2 23.2 23.2H336c26.5 0 48 21.5 48 48v56.8c0 12.8 10.4 23.2 23.2 23.2c9.2 0 17.3-5.8 22.8-13.2c8.7-11.6 20.7-18.8 34-18.8c26.5 0 48 28.7 48 64s-21.5 64-48 64c-13.3 0-25.3-7.2-34-18.8c-5.5-7.4-13.6-13.2-22.8-13.2c-12.8 0-23.2 10.4-23.2 23.2V464c0 26.5-21.5 48-48 48H279.2c-12.8 0-23.2-10.4-23.2-23.2c0-9.2 5.8-17.3 13.2-22.8c11.6-8.7 18.8-20.7 18.8-34c0-26.5-28.7-48-64-48s-64 21.5-64 48c0 13.3 7.2 25.3 18.8 34c7.4 5.5 13.2 13.6 13.2 22.8c0 12.8-10.4 23.2-23.2 23.2H48c-26.5 0-48-21.5-48-48V343.2C0 330.4 10.4 320 23.2 320c9.2 0 17.3 5.8 22.8 13.2C54.7 344.8 66.7 352 80 352c26.5 0 48-28.7 48-64s-21.5-64-48-64c-13.3 0-25.3 7.2-34 18.8C40.5 250.2 32.4 256 23.2 256C10.4 256 0 245.6 0 232.8V176c0-26.5 21.5-48 48-48H168.8c12.8 0 23.2-10.4 23.2-23.2z"/></symbol><symbol id="fa-solid-route" viewBox="0 0 512 512"><path d="M512 96c0 50.2-59.1 125.1-84.6 155c-3.8 4.4-9.4 6.1-14.5 5H320c-17.7 0-32 14.3-32 32s14.3 32 32 32h96c53 0 96 43 96 96s-43 96-96 96H139.6c8.7-9.9 19.3-22.6 30-36.8c6.3-8.4 12.8-17.6 19-27.2H416c17.7 0 32-14.3 32-32s-14.3-32-32-32H320c-53 0-96-43-96-96s43-96 96-96h39.8c-21-31.5-39.8-67.7-39.8-96c0-53 43-96 96-96s96 43 96 96zM117.1 489.1c-3.8 4.3-7.2 8.1-10.1 11.3l-1.8 2-.2-.2c-6 4.6-14.6 4-20-1.8C59.8 473 0 402.5 0 352c0-53 43-96 96-96s96 43 96 96c0 30-21.1 67-43.5 97.9c-10.7 14.7-21.7 28-30.8 38.5l-.6 .7zM128 352a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zM416 128a32 32 0 1 0 0-64 32 32 0 1 0 0 64z"/></symbol><symbol id="fa-solid-scale-balanced" viewBox="0 0 640 512"><path d="M384 32H512c17.7 0 32 14.3 32 32s-14.3 32-32 32H398.4c-5.2 25.8-22.9 47.1-46.4 57.3V448H512c17.7 0 32 14.3 32 32s-14.3 32-32 32H320 128c-17.7 0-32-14.3-32-32s14.3-32 32-32H288V153.3c-23.5-10.3-41.2-31.6-46.4-57.3H128c-17.7 0-32-14.3-32-32s14.3-32 32-32H256c14.6-19.4 37.8-32 64-32s49.4 12.6 64 32zm55.6 288H584.4L512 195.8 439.6 320zM512 416c-62.9 0-115.2-34-126-78.9c-2.6-11 1-22.3 6.7-32.1l95.2-163.2c5-8.6 14.2-13.8 24.1-13.8s19.1 5.3 24.1 13.8l95.2 163.2c5.7 9.8 9.3 21.1 6.7 32.1C627.2 382 574.9 416 512 416zM126.8 195.8L54.4 320H199.3L126.8 195.8zM.9 337.1c-2.6-11 1-22.3 6.7-32.1l95.2-163.2c5-8.6 14.2-13.8 24.1-13.8s19.1 5.3 24.1 13.8l95.2 163.2c5.7 9.8 9.3 21.1 6.7 32.1C242 382 189.7 416 126.8 416S11.7 382 .9 337.1z"/></symbol><symbol id="fa-solid-school" viewBox="0 0 640 512"><path d="M337.8 5.4C327-1.8 313-1.8 302.2 5.4L166.3 96H48C21.5 96 0 117.5 0 144V464c0 26.5 21.5 48 48 48H256V416c0-35.3 28.7-64 64-64s64 28.7 64 64v96H592c26.5 0 48-21.5 48-48V144c0-26.5-21.5-48-48-48H473.7L337.8 5.4zM96 192h32c8.8 0 16 7.2 16 16v64c0 8.8-7.2 16-16 16H96c-8.8 0-16-7.2-16-16V208c0-8.8 7.2-16 16-16zm400 16c0-8.8 7.2-16 16-16h32c8.8 0 16 7.2 16 16v64c0 8.8-7.2 16-16 16H512c-8.8 0-16-7.2-16-16V208zM96 320h32c8.8 0 16 7.2 16 16v64c0 8.8-7.2 16-16 16H96c-8.8 0-16-7.2-16-16V336c0-8.8 7.2-16 16-16zm400 16c0-8.8 7.2-16 16-16h32c8.8 0 16 7.2 16 16v64c0 8.8-7.2 16-16 16H512c-8.8 0-16-7.2-16-16V336zM232 176a88 88 0 1 1 176 0 88 88 0 1 1 -176 0zm88-48c-8.8 0-16 7.2-16 16v32c0 8.8 7.2 16 16 16h32c8.8 0 16-7.2 16-16s-7.2-16-16-16H336V144c0-8.8-7.2-16-16-16z"/></symbol><symbol id="fa-solid-shield-heart" viewBox="0 0 512 512"><path d="M269.4 2.9C265.2 1 260.7 0 256 0s-9.2 1-13.4 2.9L54.3 82.8c-22 9.3-38.4 31-38.3 57.2c.5 99.2 41.3 280.7 213.6 363.2c16.7 8 36.1 8 52.8 0C454.7 420.7 495.5 239.2 496 140c.1-26.2-16.3-47.9-38.3-57.2L269.4 2.9zM144 221.3c0-33.8 27.4-61.3 61.3-61.3c16.2 0 31.8 6.5 43.3 17.9l7.4 7.4 7.4-7.4c11.5-11.5 27.1-17.9 43.3-17.9c33.8 0 61.3 27.4 61.3 61.3c0 16.2-6.5 31.8-17.9 43.3l-82.7 82.7c-6.2 6.2-16.4 6.2-22.6 0l-82.7-82.7c-11.5-11.5-17.9-27.1-17.9-43.3z"/></symbol><symbol id="fa-solid-star" viewBox="0 0 576 512"><path d="M316.9 18C311.6 7 300.4 0 288.1 0s-23.4 7-28.8 18L195 150.3 51.4 171.5c-12 1.8-22 10.2-25.7 21.7s-.7 24.2 7.9 32.7L137.8 329 113.2 474.7c-2 12 3 24.2 12.9 31.3s23 8 33.8 2.3l128.3-68.5 128.3 68.5c10.8 5.7 23.9 4.9 33.8-2.3s14.9-19.3 12.9-31.3L438.5 329 542.7 225.9c8.6-8.5 11.7-21.2 7.9-32.7s-13.7-19.9-25.7-21.7L381.2 150.3 316.9 18z"/></symbol></svg>
+
+<!-- 1 · FAIXA DE TOPO -->
+<div class="topbar"><span><i class="dot"></i>Preço de lançamento · para pais de crianças com autismo</span></div>
+
+<!-- 2 · HERO -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="selo-pub-w"><span class="selo-pub"><i class="fa-solid fa-puzzle-piece"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-puzzle-piece"/></svg></i> Para mães e pais de crianças autistas</span></div>
+      <p class="kit-nome rv"><span class="k">Kit</span> <span class="d">Direitos</span> do <span class="a">Autista</span></p>
+      <h1 class="rv prom"><span class="k">40</span> <span class="d">pedidos</span> <span class="a">prontos</span> para garantir os direitos do seu filho autista no plano, na escola e no INSS</h1>
+      <p class="h2 rv d1">Plano de saúde, escola, BPC e carteirinha CIPTEA, <b>com a lei certa já citada</b> em cada pedido. <span class="marca">É só preencher e enviar.</span></p>
+      <p class="lead rv d2">O plano negou a terapia? A escola diz que não tem apoio? Você não precisa escrever nada do zero: cada pedido já vem pronto, com a lei certa citada, para você colocar o nome do seu filho e enviar hoje.</p>
+      <ul class="checks rv d2">
+        <li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>40 pedidos prontos, separados por situação</li>
+        <li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>A lei de cada direito já citada no texto</li>
+        <li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Campos em destaque: é só preencher</li>
+        <li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Em Word e PDF: edite no celular ou imprima</li>
+        <li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Passo a passo de onde e como entregar cada um</li>
+      </ul>
+      <div class="cta-h rv d3"><a class="btn go" href="#planos">Quero meus 40 pedidos prontos <i class="fa-solid fa-arrow-right"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-arrow-right"/></svg></i></a><p class="preco-h">A partir de <b>R$ 17,90</b> · pagamento único, sem mensalidade</p><div class="seg"><span class="seg-pill"><i class="fa-solid fa-lock"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-lock"/></svg></i> <span>Compra 100% segura · <b class="plat">Wiapy</b></span></span><p><i class="fa-regular fa-envelope"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-regular-envelope"/></svg></i><span>Pagamento processado pela <b class="plat">Wiapy</b>, no Pix ou no cartão. Assim que ele é aprovado, <b>a <span class="plat">Wiapy</span> envia o seu acesso para o seu e-mail</b>, com os pedidos em Word e PDF para usar na hora.</span></p></div></div>
+      <div class="mini-garantia"><span><i class="fa-solid fa-bolt"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-bolt"/></svg></i>Acesso imediato</span><span><i class="fa-solid fa-shield-heart"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-shield-heart"/></svg></i>30 dias de garantia</span><span><i class="fa-solid fa-lock"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-lock"/></svg></i>Compra segura</span></div>
+    </div>
+    <div class="hero-img"><img class="float" src="assets/capa-kit.webp" fetchpriority="high" decoding="async" alt="Mockup do Kit Direitos do Autista" data-ph="IMG 01 · capa-kit.webp · tablet + impressora + folhas (4:3)"></div>
+  </div>
+</header>
+
+<!-- 3 · ENTREGA -->
+<div class="entrega"><div class="wrap"><h2>Você recebe tudo na hora, direto no seu <span class="wa"><i class="fa-brands fa-whatsapp"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-brands-whatsapp"/></svg></i></span> WhatsApp e no seu <span class="em"><i class="fa-solid fa-envelope"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-envelope"/></svg></i></span> e-mail</h2></div></div>
+
+<!-- 3b · PERGUNTA DE DOR (subiu para logo depois do topo) -->
+<section class="dor">
+  <div class="wrap">
+    <h2 class="rv">Quantas semanas de terapia o seu filho já perdeu esperando uma resposta do plano?</h2>
+    <p class="rv d1">Cada semana parada pesa. <b>Um único mês de terapia coberto pelo plano vale mais do que o kit inteiro</b>, e o pedido certo pode sair hoje.</p>
+    <div class="cta rv d2"><a class="btn go" href="#planos">Quero meus 40 pedidos prontos</a></div>
+  </div>
+</section>
+
+<!-- 4 · VITRINE -->
+<section class="vitrine">
+  <div class="wrap">
+    <h2 class="rv">Veja alguns dos <span class="c-azul">pedidos</span> que você recebe</h2>
+    <p class="sub rv">Páginas reais do kit, prontas para preencher.</p>
+    <div class="slider rv" data-slider>
+      <button class="arw l" aria-label="Anterior"><i class="fa-solid fa-chevron-left"><svg class="fai" style="width:0.625em" viewBox="0 0 320 512" aria-hidden="true"><use href="#fa-solid-chevron-left"/></svg></i></button>
+      <div class="track">
+        <div class="slide"><img loading="lazy" decoding="async" src="assets/vitrine-01.webp" alt="Pedido de negativa por escrito ao plano" data-ph="IMG 02 · vitrine-01.webp"><div class="cap"><small>Plano de saúde</small>Pedido de negativa por escrito</div></div>
+        <div class="slide"><img loading="lazy" decoding="async" src="assets/vitrine-02.webp" alt="Solicitação de profissional de apoio na escola" data-ph="IMG 03 · vitrine-02.webp"><div class="cap"><small>Escola</small>Solicitação de profissional de apoio</div></div>
+        <div class="slide"><img loading="lazy" decoding="async" src="assets/vitrine-03.webp" alt="Pedido de PEI" data-ph="IMG 04 · vitrine-03.webp"><div class="cap"><small>Escola</small>Pedido de PEI</div></div>
+        <div class="slide"><img loading="lazy" decoding="async" src="assets/vitrine-04.webp" alt="Recurso do BPC" data-ph="IMG 05 · vitrine-04.webp"><div class="cap"><small>BPC / INSS</small>Recurso do BPC</div></div>
+        <div class="slide"><img loading="lazy" decoding="async" src="assets/vitrine-05.webp" alt="Solicitação da CIPTEA" data-ph="IMG 06 · vitrine-05.webp"><div class="cap"><small>Outros direitos</small>Solicitação da carteirinha CIPTEA</div></div>
+        <div class="slide"><img loading="lazy" decoding="async" src="assets/vitrine-06.webp" alt="Reclamação na ANS" data-ph="IMG 07 · vitrine-06.webp"><div class="cap"><small>Plano de saúde</small>Roteiro da reclamação na ANS</div></div>
+      </div>
+      <button class="arw r" aria-label="Próximo"><i class="fa-solid fa-chevron-right"><svg class="fai" style="width:0.625em" viewBox="0 0 320 512" aria-hidden="true"><use href="#fa-solid-chevron-right"/></svg></i></button>
+      <div class="dots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 · QUATRO CARACTERÍSTICAS -->
+<section class="carac">
+  <div class="wrap">
+    <h2 class="rv">Os pedidos do Kit Direitos do Autista são:</h2>
+    <div class="grid4" style="margin-top:30px">
+      <div class="card rv"><div class="ico i1"><i class="fa-solid fa-file-signature"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-file-signature"/></svg></i></div><h3>Prontos para enviar</h3><p>O texto já está escrito. Você só preenche os dados.</p></div>
+      <div class="card rv d1"><div class="ico i2"><i class="fa-solid fa-scale-balanced"><svg class="fai" style="width:1.250em" viewBox="0 0 640 512" aria-hidden="true"><use href="#fa-solid-scale-balanced"/></svg></i></div><h3>Com a lei citada</h3><p>Cada pedido mostra o artigo que garante aquele direito.</p></div>
+      <div class="card rv d2"><div class="ico i3"><i class="fa-solid fa-folder-tree"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-folder-tree"/></svg></i></div><h3>Organizados por situação</h3><p>Plano, escola, INSS e documentos, cada um na sua pasta.</p></div>
+      <div class="card rv d3"><div class="ico i4"><i class="fa-solid fa-route"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-route"/></svg></i></div><h3>Com guia de entrega</h3><p>Onde protocolar, o prazo de resposta e o que fazer se negarem.</p></div>
+    </div>
+    <p class="nota rv">Pedidos prontos para usar hoje.</p>
+    <div class="cta rv"><a class="btn go" href="#planos">Quero o Kit Direitos do Autista</a></div>
+  </div>
+</section>
+
+<!-- 6 · BENEFÍCIOS -->
+<section class="benef">
+  <div class="wrap">
+    <h2 class="rv">Com o kit, você para de pesquisar e começa a <span class="c-azul">pedir por escrito</span> o que é direito do seu filho</h2>
+    <ul class="lista-b" style="margin-top:30px">
+      <li class="rv"><i class="fa-solid fa-circle-check"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-circle-check"/></svg></i>Para de perder noites procurando modelo na internet</li>
+      <li class="rv d1"><i class="fa-solid fa-circle-check"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-circle-check"/></svg></i>Pede por escrito e com protocolo, em vez de só conversar no balcão</li>
+      <li class="rv d1"><i class="fa-solid fa-circle-check"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-circle-check"/></svg></i>Mostra ao plano e à escola que conhece a lei</li>
+      <li class="rv d2"><i class="fa-solid fa-circle-check"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-circle-check"/></svg></i>Não esquece nenhum direito: está tudo numa lista só</li>
+      <li class="rv d2"><i class="fa-solid fa-circle-check"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-circle-check"/></svg></i>Economiza a consulta só para "escrever um pedido"</li>
+    </ul>
+    <div class="cta rv"><a class="btn go" href="#planos">Quero acessar agora e usar hoje</a></div>
+  </div>
+  <div class="marquee"><div class="mq">
+    <img loading="lazy" decoding="async" src="assets/uso-01.webp" alt="" data-ph="IMG 08 · uso-01.webp"><img loading="lazy" decoding="async" src="assets/uso-02.webp" alt="" data-ph="IMG 09 · uso-02.webp"><img loading="lazy" decoding="async" src="assets/uso-03.webp" alt="" data-ph="IMG 10 · uso-03.webp"><img loading="lazy" decoding="async" src="assets/uso-04.webp" alt="" data-ph="IMG 11 · uso-04.webp"><img loading="lazy" decoding="async" src="assets/uso-05.webp" alt="" data-ph="IMG 12 · uso-05.webp">
+  </div></div>
+</section>
+
+
+
+<!-- 8 · IDEAL PARA VOCÊ -->
+<section class="ideal">
+  <div class="wrap">
+    <h2 class="rv">Este kit é para você que deseja</h2>
+    <div class="grid3" style="margin-top:30px">
+      <div class="it rv"><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i><div><h3>Conseguir a resposta do plano por escrito</h3><p>Pedir a negativa formal e saber o próximo passo se ela vier.</p></div></div>
+      <div class="it rv d1"><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i><div><h3>Pedir o apoio do seu filho na escola</h3><p>Profissional de apoio, PEI e adaptações, com a lei citada.</p></div></div>
+      <div class="it rv d2"><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i><div><h3>Dar entrada no BPC sem se perder</h3><p>A lista dos documentos e o pedido de recurso se for indeferido.</p></div></div>
+      <div class="it rv"><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i><div><h3>Tirar a carteirinha CIPTEA</h3><p>O pedido pronto e onde fazer, para usar a prioridade.</p></div></div>
+      <div class="it rv d1"><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i><div><h3>Parar de explicar tudo de novo</h3><p>Uma ficha do seu filho pronta para a escola e os terapeutas.</p></div></div>
+      <div class="it rv d2"><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i><div><h3>Agir hoje, sem esperar</h3><p>Abrir o arquivo, preencher e enviar.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 · TUDO O QUE VOCÊ VAI RECEBER -->
+<section class="recebe">
+  <div class="wrap">
+    <h2 class="rv">Tudo o que você vai receber</h2>
+    <p style="text-align:center;margin-bottom:10px" class="rv"><span class="tag">⚡ ACESSO IMEDIATO</span></p>
+    <p class="sub rv">Tudo foi organizado para ser simples: você escolhe a situação e já tem o pedido na mão.</p>
+    <div class="recebe-grid">
+      <div class="rv"><img loading="lazy" decoding="async" src="assets/capa-kit.webp" alt="Kit Direitos do Autista" data-ph="IMG 01 · capa-kit.webp (repete)"></div>
+      <div>
+        <div class="pastas rv">
+          <div class="pasta p1"><b>12</b><span>pedidos para o plano de saúde</span></div>
+          <div class="pasta p2"><b>12</b><span>pedidos para a escola</span></div>
+          <div class="pasta p3"><b>6</b><span>documentos para o BPC / INSS</span></div>
+          <div class="pasta p4"><b>10</b><span>pedidos de outros direitos</span></div>
+        </div>
+        <ul class="lista-r rv d1">
+          <li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>A lei de cada direito citada no pedido</li>
+          <li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Campos em destaque para preencher</li>
+          <li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Arquivos em Word (editáveis) e PDF</li>
+          <li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Guia de entrega: onde protocolar e prazo de resposta</li>
+          <li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>O que fazer se negarem (próximo pedido da sequência)</li>
+          <li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Ficha "Conheça meu filho" para a escola e os terapeutas</li>
+          <li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Controle de protocolos: o que pediu, quando e a resposta</li>
+          <li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Acesso vitalício, sem mensalidade</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · BÔNUS -->
+<section class="bonus">
+  <div class="wrap">
+    <div class="bonus-head">
+      <p class="k1 rv">NO PLANO COMPLETO, TEM MAIS:</p>
+      <h2 class="rv d1">🔥 6 bônus exclusivos do Plano Completo</h2>
+    </div>
+    <div class="grid2">
+      <div class="bn rv"><div class="num">BÔNUS #1</div><div class="bimg"><img loading="lazy" decoding="async" src="assets/bonus-1.webp" alt="200 Pictogramas de Rotina" data-ph="IMG 13 · bonus-1.webp"></div><div class="bd"><h3>200 Pictogramas de Rotina para Imprimir</h3><p>A rotina na parede: a criança vê o que vem agora e o que vem depois.</p><ul><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Manhã, banho, escola e hora de dormir</li><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Quadro "Primeiro → Depois"</li><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Sentimentos e pedidos rápidos</li></ul></div></div>
+      <div class="bn rv d1"><div class="num">BÔNUS #2</div><div class="bimg"><img loading="lazy" decoding="async" src="assets/bonus-2.webp" alt="Checklist dos Primeiros 30 Dias" data-ph="IMG 14 · bonus-2.webp"></div><div class="bd"><h3>Checklist dos Primeiros 30 Dias Depois do Laudo</h3><p>Uma folha com a ordem certa: o que pedir primeiro, depois e depois.</p><ul><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Semana 1: documentos e plano</li><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Semana 2: escola</li><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Semanas 3 e 4: INSS e CIPTEA</li></ul></div></div>
+      <div class="bn rv"><div class="num">BÔNUS #3</div><div class="bimg"><img loading="lazy" decoding="async" src="assets/bonus-3.webp" alt="Pasta do Meu Filho" data-ph="IMG 15 · bonus-3.webp"></div><div class="bd"><h3>Pasta do Meu Filho (organizador para imprimir)</h3><p>Laudos, relatórios, receitas e protocolos num lugar só.</p><ul><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Capas e divisórias</li><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Folha de controle de consultas</li><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Lista de terapeutas e contatos</li></ul></div></div>
+      <div class="bn rv d1"><div class="num">BÔNUS #4</div><div class="bimg"><img loading="lazy" decoding="async" src="assets/bonus-4.webp" alt="Frases Prontas para Reunião na Escola" data-ph="IMG 16 · bonus-4.webp"></div><div class="bd"><h3>Frases Prontas para Reunião na Escola</h3><p>O que dizer, e como, para pedir o que seu filho precisa sem briga.</p><ul><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Abrir a reunião</li><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Pedir adaptação</li><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Registrar o combinado por escrito</li></ul></div></div>
+      <div class="bn rv"><div class="num">BÔNUS #5</div><div class="bimg"><img loading="lazy" decoding="async" src="assets/bonus-5.webp" alt="Controle dos 40 Pedidos: Planilha de Prazos e Protocolos" data-ph="IMG 19 · bonus-5.webp"></div><div class="bd"><h3>Controle dos 40 Pedidos: Planilha de Prazos e Protocolos</h3><p>Você anota o pedido e a planilha calcula até quando eles têm para responder.</p><ul><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Prazo de cada pedido calculado sozinho</li><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Fica vermelho quando é hora de cobrar</li><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Mostra o próximo pedido do kit se negarem</li></ul></div></div>
+      <div class="bn rv d1"><div class="num">BÔNUS #6</div><div class="bimg"><img loading="lazy" decoding="async" src="assets/bonus-6.webp" alt="Pedido Extra: Cartas Prontas para Médico e Terapeutas" data-ph="IMG 20 · bonus-6.webp"></div><div class="bd"><h3>Pedido Extra: Cartas Prontas para Médico e Terapeutas</h3><p>O relatório certo deixa seus 40 pedidos mais fortes. Peça do jeito certo e confira antes de anexar.</p><ul><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Relatório da terapeuta para a escola</li><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Laudo atualizado e relatório de evolução</li><li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Checklist de conferência por pedido</li></ul></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 · DEPOIMENTOS E PROVAS REAIS (ANTES DA OFERTA) -->
+<section class="depo" id="depoimentos">
+  <div class="wrap">
+    <div class="depo-head">
+      <p class="k1 rv">QUEM JÁ USOU APROVA</p>
+      <h2 class="rv d1">Veja o que dizem as famílias que <span class="c-azul">já usam o kit na prática</span></h2>
+      <p class="sub rv d2">Mensagens reais de mães que conquistaram segurança e garantiram os direitos dos seus filhos na escola e no plano de saúde.</p>
+    </div>
+
+    <div class="depo-grid">
+      <!-- Prova 1: Escola e PEI -->
+      <div class="depo-card rv">
+        <div class="depo-badge">
+          <span><i class="fa-solid fa-school"><svg class="fai" style="width:1.250em" viewBox="0 0 640 512" aria-hidden="true"><use href="#fa-solid-school"/></svg></i> Escola &amp; Plano Pedagógico (PEI)</span>
+          <span class="stars"><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i></span>
+        </div>
+        <div class="depo-img"><img src="assets/depoimento-1.webp" alt="Depoimento Maria Lúcia sobre pedido para escola e PEI" loading="lazy"></div>
+        <div class="depo-caption">
+          <p class="quote">"Já achei o pedido pra escola... e achei também o de PEI. <mark>Já me ajudou a organizar o que eu preciso levar pra reunião</mark>."</p>
+          <p class="author"><i class="fa-solid fa-circle-check"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-circle-check"/></svg></i> <b>Maria Lúcia</b> · Mensagem recebida pelo WhatsApp</p>
+        </div>
+      </div>
+
+      <!-- Prova 2: Plano de Saúde e Negativa -->
+      <div class="depo-card rv d1">
+        <div class="depo-badge">
+          <span><i class="fa-solid fa-file-medical"><svg class="fai" style="width:0.750em" viewBox="0 0 384 512" aria-hidden="true"><use href="#fa-solid-file-medical"/></svg></i> Plano de Saúde &amp; Negativa por Escrito</span>
+          <span class="stars"><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i></span>
+        </div>
+        <div class="depo-img"><img src="assets/depoimento-2.webp" alt="Depoimento Priscilla Oliveira sobre negativa por escrito do plano de saúde" loading="lazy"></div>
+        <div class="depo-caption">
+          <p class="quote">"Eles só tinham me respondido por telefone e eu não sabia como pedir a negativa por escrito. <mark>Pelo menos agora sei o que escrever</mark>."</p>
+          <p class="author"><i class="fa-solid fa-circle-check"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-circle-check"/></svg></i> <b>Priscilla Oliveira</b> · Mensagem recebida pelo WhatsApp</p>
+        </div>
+      </div>
+
+      <!-- Prova 3: Organização de Laudos e Documentos -->
+      <div class="depo-card rv">
+        <div class="depo-badge">
+          <span><i class="fa-solid fa-folder-open"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-folder-open"/></svg></i> Organização de Laudos &amp; Protocolos</span>
+          <span class="stars"><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i></span>
+        </div>
+        <div class="depo-img"><img src="assets/depoimento-3.webp" alt="Depoimento Cássia sobre organização de documentos e qualidade do material" loading="lazy"></div>
+        <div class="depo-caption">
+          <p class="quote">"Tava com laudo num lugar, receita em outro e protocolos tudo misturado. <mark>Sem contar com a qualidade do material. Obrigada mesmo!</mark>"</p>
+          <p class="author"><i class="fa-solid fa-circle-check"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-circle-check"/></svg></i> <b>Cássia - SP</b> · Mensagem recebida pelo WhatsApp</p>
+        </div>
+      </div>
+
+      <!-- Prova 4: Celular e Facilidade -->
+      <div class="depo-card rv d1">
+        <div class="depo-badge">
+          <span><i class="fa-solid fa-mobile-screen"><svg class="fai" style="width:0.750em" viewBox="0 0 384 512" aria-hidden="true"><use href="#fa-solid-mobile-screen"/></svg></i> Facilidade de Acesso pelo Celular</span>
+          <span class="stars"><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i><i class="fa-solid fa-star"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-star"/></svg></i></span>
+        </div>
+        <div class="depo-img"><img src="assets/depoimento-4.webp" alt="Depoimento Maria Vitória sobre preenchimento e abertura no celular" loading="lazy"></div>
+        <div class="depo-caption">
+          <p class="quote">"Consegui abrir os arquivos no celular. <mark>Achei que ia ser complicado, mas o Word abriu certinho</mark>. Vou preencher pelo celular."</p>
+          <p class="author"><i class="fa-solid fa-circle-check"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-circle-check"/></svg></i> <b>Maria Vitória dos Anjos</b> · Mensagem recebida pelo WhatsApp</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chamada para ação de retorno aos planos -->
+    <div style="text-align:center;margin-top:38px" class="rv">
+      <a class="btn go" href="#planos">Quero garantir os direitos do meu filho <i class="fa-solid fa-arrow-right"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-arrow-right"/></svg></i></a>
+      <p style="margin-top:12px;font-size:14px;color:var(--cinza);display:flex;align-items:center;justify-content:center;gap:6px">
+        <i class="fa-solid fa-lock" style="color:var(--teal)"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-lock"/></svg></i> Acesso imediato liberado no seu e-mail
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- 12 · PLANOS -->
+<section class="planos" id="planos">
+  <div class="wrap">
+    <div class="lanc rv"><span>💙 Preço de lançamento</span></div>
+    <h2 class="rv">Escolha a opção ideal para você</h2>
+    <div class="pgrid" style="margin-top:44px">
+      <div class="plano rv">
+        <h3>Plano Básico</h3>
+        <div class="pimg"><img loading="lazy" decoding="async" src="assets/basico.webp" alt="Plano Básico" data-ph="IMG 17 · basico.webp"></div>
+        <ul>
+          <li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Kit Direitos do Autista: 40 pedidos prontos</li>
+          <li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Acesso imediato pela área de membros</li>
+        </ul>
+        <p class="de">de <s>R$ 27,90</s> por:</p>
+        <div class="preco"><small>R$</small>17,90</div>
+        <p class="parc">ou parcelado no cartão</p>
+        <span class="eco">Você economiza R$ 10,00</span>
+        <a class="btn sec full" id="btn-basico" href="#">Quero o Básico por R$ 17,90</a><div class="seg seg-card"><span class="seg-pill"><i class="fa-solid fa-lock"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-lock"/></svg></i> <span>Compra 100% segura · <b class="plat">Wiapy</b></span></span><p><i class="fa-regular fa-envelope"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-regular-envelope"/></svg></i><span>Pagamento processado pela <b class="plat">Wiapy</b>. Aprovado o pagamento, <b>o acesso chega no seu e-mail</b> na hora.</span></p></div>
+      </div>
+      <div class="plano top rv d1">
+        <div class="ribbon">⚡ MAIS VENDIDO</div>
+        <h3 style="margin-top:8px">Plano Completo</h3>
+        <span class="dobro">⚡ 2x mais conteúdo</span>
+        <div class="pimg"><img loading="lazy" decoding="async" src="assets/completo.webp" alt="Plano Completo" data-ph="IMG 18 · completo.webp"></div>
+        <ul>
+          <li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Kit Direitos do Autista: 40 pedidos prontos</li>
+          <li><i class="fa-solid fa-check"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-check"/></svg></i>Guia de entrega + controle de protocolos</li>
+          <li class="bon"><i class="fa-solid fa-gift"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-gift"/></svg></i>Bônus #1: 200 Pictogramas de Rotina</li>
+          <li class="bon"><i class="fa-solid fa-gift"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-gift"/></svg></i>Bônus #2: Checklist dos Primeiros 30 Dias</li>
+          <li class="bon"><i class="fa-solid fa-gift"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-gift"/></svg></i>Bônus #3: Pasta do Meu Filho</li>
+          <li class="bon"><i class="fa-solid fa-gift"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-gift"/></svg></i>Bônus #4: Frases Prontas para Reunião na Escola</li>
+          <li class="bon"><i class="fa-solid fa-gift"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-gift"/></svg></i>Bônus #5: Planilha de Prazos e Protocolos</li>
+          <li class="bon"><i class="fa-solid fa-gift"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-gift"/></svg></i>Bônus #6: Cartas Prontas para Médico e Terapeutas</li>
+        </ul>
+        <p class="de">de <s>R$ 37,90</s> por:</p>
+        <div class="preco"><small>R$</small>27,90</div>
+        <p class="parc">ou parcelado no cartão</p>
+        <span class="eco">Você economiza R$ 10,00</span>
+        <a class="btn full ck" data-plano="completo" data-valor="27.90" href="#">Quero o Completo por R$ 27,90</a>
+        <div class="pagto"><span><i class="fa-brands fa-pix"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-brands-pix"/></svg></i>Pix</span><span><i class="fa-solid fa-credit-card"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-credit-card"/></svg></i>Cartão</span></div><div class="seg seg-card"><span class="seg-pill"><i class="fa-solid fa-lock"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-lock"/></svg></i> <span>Compra 100% segura · <b class="plat">Wiapy</b></span></span><p><i class="fa-regular fa-envelope"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-regular-envelope"/></svg></i><span>Pagamento processado pela <b class="plat">Wiapy</b>. Aprovado o pagamento, <b>o acesso chega no seu e-mail</b> na hora.</span></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 · ÂNCORA -->
+<section class="ancora">
+  <div class="wrap"><div class="box rv"><i class="fa-solid fa-circle-check"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-circle-check"/></svg></i><div><h3>Um único mês de terapia coberto pelo plano vale mais do que o kit inteiro.</h3><p>E os pedidos ficam com você para usar sempre que precisar.</p></div></div></div>
+</section>
+
+<!-- 14 · GARANTIA -->
+<section class="garantia">
+  <div class="wrap narrow">
+    <div class="gbox rv">
+      <div class="selo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" role="img" aria-label="Garantia de 30 dias">
+<defs>
+ <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1a8"/><stop offset=".28" stop-color="#e9b949"/><stop offset=".55" stop-color="#b9821f"/><stop offset=".78" stop-color="#f3cf6a"/><stop offset="1" stop-color="#9c6a14"/></linearGradient>
+ <linearGradient id="ouro2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff4c2"/><stop offset=".45" stop-color="#f0c75a"/><stop offset="1" stop-color="#b07a18"/></linearGradient>
+ <radialGradient id="azul" cx=".5" cy=".42" r=".6"><stop offset="0" stop-color="#2b3b63"/><stop offset=".6" stop-color="#141d33"/><stop offset="1" stop-color="#0a1020"/></radialGradient>
+ <radialGradient id="raio" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffffff" stop-opacity=".35"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+ <path id="arcoTopo" d="M103 300 A197 197 0 0 1 497 300"/>
+ <path id="arcoBase" d="M100 300 A200 200 0 0 0 500 300"/>
+ <filter id="sombra" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity=".28"/></filter>
+</defs>
+<g filter="url(#sombra)">
+ <polygon points="300.0,4.0 323.5,31.0 351.4,8.5 369.9,39.2 401.2,21.9 414.1,55.3 448.0,43.7 454.9,78.8 490.3,73.3 490.9,109.1 526.7,109.7 521.2,145.1 556.3,152.0 544.7,185.9 578.1,198.8 560.8,230.1 591.5,248.6 569.0,276.5 596.0,300.0 569.0,323.5 591.5,351.4 560.8,369.9 578.1,401.2 544.7,414.1 556.3,448.0 521.2,454.9 526.7,490.3 490.9,490.9 490.3,526.7 454.9,521.2 448.0,556.3 414.1,544.7 401.2,578.1 369.9,560.8 351.4,591.5 323.5,569.0 300.0,596.0 276.5,569.0 248.6,591.5 230.1,560.8 198.8,578.1 185.9,544.7 152.0,556.3 145.1,521.2 109.7,526.7 109.1,490.9 73.3,490.3 78.8,454.9 43.7,448.0 55.3,414.1 21.9,401.2 39.2,369.9 8.5,351.4 31.0,323.5 4.0,300.0 31.0,276.5 8.5,248.6 39.2,230.1 21.9,198.8 55.3,185.9 43.7,152.0 78.8,145.1 73.3,109.7 109.1,109.1 109.7,73.3 145.1,78.8 152.0,43.7 185.9,55.3 198.8,21.9 230.1,39.2 248.6,8.5 276.5,31.0" fill="url(#ouro)"/>
+ <circle cx="300" cy="300" r="258" fill="url(#ouro2)" stroke="#8c5e12" stroke-width="3"/>
+ <circle cx="300" cy="300" r="246" fill="none" stroke="#10182b" stroke-width="8"/>
+ <circle cx="300" cy="300" r="176" fill="#10182b"/>
+ <circle cx="300" cy="300" r="168" fill="url(#azul)"/>
+ <path d="M300 300 L469.9 293.5 L469.9 306.5Z" fill="url(#raio)"/><path d="M300 300 L468.8 320.1 L466.8 333.0Z" fill="url(#raio)"/><path d="M300 300 L463.6 346.3 L459.5 358.7Z" fill="url(#raio)"/><path d="M300 300 L454.3 371.3 L448.4 382.9Z" fill="url(#raio)"/><path d="M300 300 L441.3 394.6 L433.6 405.1Z" fill="url(#raio)"/><path d="M300 300 L424.7 415.5 L415.5 424.7Z" fill="url(#raio)"/><path d="M300 300 L405.1 433.6 L394.6 441.3Z" fill="url(#raio)"/><path d="M300 300 L382.9 448.4 L371.3 454.3Z" fill="url(#raio)"/><path d="M300 300 L358.7 459.5 L346.3 463.6Z" fill="url(#raio)"/><path d="M300 300 L333.0 466.8 L320.1 468.8Z" fill="url(#raio)"/><path d="M300 300 L306.5 469.9 L293.5 469.9Z" fill="url(#raio)"/><path d="M300 300 L279.9 468.8 L267.0 466.8Z" fill="url(#raio)"/><path d="M300 300 L253.7 463.6 L241.3 459.5Z" fill="url(#raio)"/><path d="M300 300 L228.7 454.3 L217.1 448.4Z" fill="url(#raio)"/><path d="M300 300 L205.4 441.3 L194.9 433.6Z" fill="url(#raio)"/><path d="M300 300 L184.5 424.7 L175.3 415.5Z" fill="url(#raio)"/><path d="M300 300 L166.4 405.1 L158.7 394.6Z" fill="url(#raio)"/><path d="M300 300 L151.6 382.9 L145.7 371.3Z" fill="url(#raio)"/><path d="M300 300 L140.5 358.7 L136.4 346.3Z" fill="url(#raio)"/><path d="M300 300 L133.2 333.0 L131.2 320.1Z" fill="url(#raio)"/><path d="M300 300 L130.1 306.5 L130.1 293.5Z" fill="url(#raio)"/><path d="M300 300 L131.2 279.9 L133.2 267.0Z" fill="url(#raio)"/><path d="M300 300 L136.4 253.7 L140.5 241.3Z" fill="url(#raio)"/><path d="M300 300 L145.7 228.7 L151.6 217.1Z" fill="url(#raio)"/><path d="M300 300 L158.7 205.4 L166.4 194.9Z" fill="url(#raio)"/><path d="M300 300 L175.3 184.5 L184.5 175.3Z" fill="url(#raio)"/><path d="M300 300 L194.9 166.4 L205.4 158.7Z" fill="url(#raio)"/><path d="M300 300 L217.1 151.6 L228.7 145.7Z" fill="url(#raio)"/><path d="M300 300 L241.3 140.5 L253.7 136.4Z" fill="url(#raio)"/><path d="M300 300 L267.0 133.2 L279.9 131.2Z" fill="url(#raio)"/><path d="M300 300 L293.5 130.1 L306.5 130.1Z" fill="url(#raio)"/><path d="M300 300 L320.1 131.2 L333.0 133.2Z" fill="url(#raio)"/><path d="M300 300 L346.3 136.4 L358.7 140.5Z" fill="url(#raio)"/><path d="M300 300 L371.3 145.7 L382.9 151.6Z" fill="url(#raio)"/><path d="M300 300 L394.6 158.7 L405.1 166.4Z" fill="url(#raio)"/><path d="M300 300 L415.5 175.3 L424.7 184.5Z" fill="url(#raio)"/><path d="M300 300 L433.6 194.9 L441.3 205.4Z" fill="url(#raio)"/><path d="M300 300 L448.4 217.1 L454.3 228.7Z" fill="url(#raio)"/><path d="M300 300 L459.5 241.3 L463.6 253.7Z" fill="url(#raio)"/><path d="M300 300 L466.8 267.0 L468.8 279.9Z" fill="url(#raio)"/>
+ <circle cx="300" cy="300" r="168" fill="none" stroke="url(#ouro)" stroke-width="6"/>
+ <circle cx="300" cy="300" r="180" fill="none" stroke="url(#ouro)" stroke-width="4"/>
+</g>
+<text font-family="Archivo Black,Archivo,Arial Black,Arial" font-weight="900" font-size="46" fill="#10182b" letter-spacing="5" text-anchor="middle"><textPath href="#arcoTopo" startOffset="50%">GARANTIA</textPath></text>
+<text font-family="Archivo Black,Archivo,Arial Black,Arial" font-weight="900" font-size="46" fill="#10182b" letter-spacing="5" text-anchor="middle" dominant-baseline="hanging"><textPath href="#arcoBase" startOffset="50%">GARANTIA</textPath></text>
+<path d="M103.0,251.0L105.7,258.3L113.5,258.6L107.4,263.4L109.5,270.9L103.0,266.6L96.5,270.9L98.6,263.4L92.5,258.6L100.3,258.3Z" fill="#10182b"/><path d="M96.0,289.0L98.7,296.3L106.5,296.6L100.4,301.4L102.5,308.9L96.0,304.6L89.5,308.9L91.6,301.4L85.5,296.6L93.3,296.3Z" fill="#10182b"/><path d="M103.0,327.0L105.7,334.3L113.5,334.6L107.4,339.4L109.5,346.9L103.0,342.6L96.5,346.9L98.6,339.4L92.5,334.6L100.3,334.3Z" fill="#10182b"/><path d="M497.0,251.0L499.7,258.3L507.5,258.6L501.4,263.4L503.5,270.9L497.0,266.6L490.5,270.9L492.6,263.4L486.5,258.6L494.3,258.3Z" fill="#10182b"/><path d="M504.0,289.0L506.7,296.3L514.5,296.6L508.4,301.4L510.5,308.9L504.0,304.6L497.5,308.9L499.6,301.4L493.5,296.6L501.3,296.3Z" fill="#10182b"/><path d="M497.0,327.0L499.7,334.3L507.5,334.6L501.4,339.4L503.5,346.9L497.0,342.6L490.5,346.9L492.6,339.4L486.5,334.6L494.3,334.3Z" fill="#10182b"/>
+<g transform="translate(300 0) scale(.78 1) translate(-300 0)"><text x="300" y="372" text-anchor="middle" font-family="Archivo,Arial Black,Arial" font-weight="900" font-size="190" fill="url(#ouro2)" stroke="#7a4f0e" stroke-width="2">30</text></g>
+<text x="300" y="438" text-anchor="middle" font-family="Archivo,Arial Black,Arial" font-weight="900" font-size="54" fill="url(#ouro2)" letter-spacing="2">DIAS</text>
+</svg></div>
+      <div>
+        <h2>Você tem 30 dias de garantia no Kit Direitos do Autista.</h2>
+        <p>Mesmo depois de baixar: se você achar que os pedidos não servem para a sua situação, ou simplesmente não quiser continuar, é só pedir o reembolso. <b>Sem burocracia e sem explicação.</b></p>
+        <p>Você não está comprando uma promessa. Está comprando <b>pedidos prontos, com a lei citada, para usar hoje.</b></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 15 · COMO É O ACESSO -->
+<section class="acesso" style="padding-top:20px">
+  <div class="wrap">
+    <h2 class="rv">Como é o acesso (passo a passo)</h2>
+    <div class="passos" style="margin-top:40px">
+      <div class="passo rv"><i class="fa-solid fa-cart-shopping"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-cart-shopping"/></svg></i><h3>Conclua sua compra</h3><p>O acesso é liberado assim que o pagamento é aprovado.</p></div>
+      <div class="passo rv d1"><i class="fa-solid fa-id-card"><svg class="fai" style="width:1.125em" viewBox="0 0 576 512" aria-hidden="true"><use href="#fa-solid-id-card"/></svg></i><h3>Entre na área de membros</h3><p>Você recebe o login no e-mail e no WhatsApp.</p></div>
+      <div class="passo rv d2"><i class="fa-solid fa-download"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-download"/></svg></i><h3>Baixe os arquivos</h3><p>Pedidos em Word e PDF, separados por pasta.</p></div>
+      <div class="passo rv d3"><i class="fa-solid fa-paper-plane"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-solid-paper-plane"/></svg></i><h3>Preencha e envie</h3><p>Coloque os dados do seu filho, imprima ou mande por e-mail e guarde o protocolo.</p></div>
+    </div>
+    <div class="cta rv"><a class="btn go" href="#planos">Quero meu acesso agora</a></div>
+  </div>
+</section>
+
+<!-- 16 · FAQ -->
+<section class="faq" style="background:#fff">
+  <div class="wrap narrow">
+    <h2 class="rv">Perguntas frequentes</h2>
+    <div style="margin-top:30px">
+      <details class="rv"><summary>O kit substitui um advogado?</summary><div class="ans">Não. Os pedidos servem para você pedir por escrito o que já é direito do seu filho. Se o pedido for negado e for preciso entrar na Justiça, aí sim você vai precisar de advogado ou da Defensoria Pública. E vai chegar lá com tudo documentado.</div></details>
+      <details class="rv"><summary>Serve para qualquer plano de saúde?</summary><div class="ans">Sim. As regras citadas valem para todos os planos regulados pela ANS.</div></details>
+      <details class="rv"><summary>Serve para escola particular e pública?</summary><div class="ans">Sim. Há pedidos para as duas.</div></details>
+      <details class="rv"><summary>Meu filho ainda não tem laudo. Serve?</summary><div class="ans">Alguns pedidos exigem o laudo ou o relatório médico. O checklist mostra o que você pode adiantar já.</div></details>
+      <details class="rv"><summary>Consigo editar pelo celular?</summary><div class="ans">Sim. O Word abre no celular, e o PDF também dá para preencher e imprimir.</div></details>
+      <details class="rv"><summary>As leis estão atualizadas?</summary><div class="ans">Sim. Foram conferidas em novembro de 2026, e cada pedido cita a norma.</div></details>
+      <details class="rv"><summary>O acesso é imediato?</summary><div class="ans">Sim, logo depois da aprovação do pagamento.</div></details>
+      <details class="rv"><summary>É assinatura?</summary><div class="ans">Não. É pagamento único, com acesso vitalício.</div></details>
+      <details class="rv"><summary>Como funciona a garantia?</summary><div class="ans">Você tem 30 dias, mesmo depois de baixar. É só pedir o reembolso pela <b class="plat">Wiapy</b>, a plataforma de pagamento.</div></details>
+    </div>
+    <div class="cta rv"><a class="btn go" href="#planos">Quero o Kit Direitos do Autista</a><div class="seg"><span class="seg-pill"><i class="fa-solid fa-lock"><svg class="fai" style="width:0.875em" viewBox="0 0 448 512" aria-hidden="true"><use href="#fa-solid-lock"/></svg></i> <span>Compra 100% segura · <b class="plat">Wiapy</b></span></span><p><i class="fa-regular fa-envelope"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-regular-envelope"/></svg></i><span>Pagamento processado pela <b class="plat">Wiapy</b>, no Pix ou no cartão. Assim que ele é aprovado, <b>a <span class="plat">Wiapy</span> envia o seu acesso para o seu e-mail</b>, com os pedidos em Word e PDF para usar na hora.</span></p></div></div>
+  </div>
+</section>
+
+<!-- 17 · RODAPÉ -->
+<footer>
+  <div class="wrap">
+    <p>Este site não é afiliado ao Facebook™, Instagram™, Google™ ou qualquer outra plataforma mencionada.</p>
+    <p>O Kit Direitos do Autista é um material prático e organizado: 40 pedidos prontos, com a lei citada em cada um e o passo a passo de entrega, para você pedir por escrito, com segurança, o que já é direito do seu filho. É um material informativo e não substitui a orientação jurídica individual nos casos que precisarem ir à Justiça.</p>
+    <p>Todos os direitos sobre a obra "Kit Direitos do Autista" são reservados, nos termos da Lei nº 9.610/98.</p>
+    <p>Suporte: <a href="mailto:hubdigital.suporte@gmail.com" style="color:#fff;font-weight:700">hubdigital.suporte@gmail.com</a></p>
+  </div>
+</footer>
+
+<div class="pop" id="pop" role="dialog" aria-modal="true" aria-labelledby="pop-t" hidden>
+  <div class="pop-box">
+    <button class="pop-x" id="pop-x" aria-label="Fechar">×</button>
+    <span class="pop-tag">ESPERA! OFERTA SÓ NESTA TELA</span>
+    <h3 id="pop-t">Leve o <em>Completo</em> por <span style="white-space:nowrap">R$ 25,90</span></h3>
+    <p>Por só <b>R$ 8 a mais</b> que o Básico, você leva os 40 pedidos, o guia de entrega e os <b>6 bônus</b>, incluindo a Planilha de Prazos e Protocolos e as Cartas Prontas para Médico e Terapeutas.</p>
+    <div class="pop-preco"><s>R$ 27,90</s> R$ 25,90</div>
+    <a class="btn ck" data-plano="completo-popup" data-valor="25.90" href="#">Sim, quero o Completo por R$ 25,90</a>
+    <a class="pop-no ck" data-plano="basico" data-valor="17.90" href="#">Não, quero só o Básico por R$ 17,90</a>
+  </div>
+</div>
+
+<div class="sticky" id="sticky"><a class="btn go" href="#planos">Quero meus pedidos · a partir de R$ 17,90</a></div>
+
+<script>
+(function(){
+  // ===== RASTREAMENTO: eventos da página =====
+  function track(ev,dados,custom){ if(!window.fbq) return; fbq(custom?'trackCustom':'track',ev,dados||{}); }
+  var feitos={}; function umaVez(k,fn){ if(!feitos[k]){feitos[k]=1;fn();} }
+  // links de checkout com UTMs, fbclid, _fbc e _fbp repassados para a Wiapy
+  function ckUrl(base){
+    if(!base||base.charAt(0)==='#') return base;
+    try{
+      var u=new URL(base),p=Object.assign({},KDA.utm);
+      if(KDA.fbclid) p.fbclid=KDA.fbclid;
+      var fbc=KDA.cookie('_fbc'),fbp=KDA.cookie('_fbp');
+      if(fbc) p.fbc=fbc; if(fbp) p.fbp=fbp;
+      Object.keys(p).forEach(function(k){ if(!u.searchParams.has(k)) u.searchParams.set(k,p[k]); });
+      return u.toString();
+    }catch(e){ return base; }
+  }
+  document.querySelectorAll('.ck').forEach(function(a){
+    var base = {completo:CFG.checkoutCompleto,'completo-popup':CFG.checkoutCompletoPopup,basico:CFG.checkoutBasico}[a.dataset.plano];
+    a.href = ckUrl(base);
+    a.addEventListener('click',function(){
+      a.href = ckUrl(base); // atualiza com o _fbp/_fbc já gravados
+    });
+  });
+  // cliques nos botões que levam aos planos (qual seção gerou o clique)
+  document.querySelectorAll('a.go').forEach(function(a){
+    a.addEventListener('click',function(){
+      var sec=a.closest('section,header,div.sticky'); var onde=sec?(sec.id||sec.className.split(' ')[0]):'pagina';
+      track('CliqueCTA',{posicao:onde,texto:a.textContent.trim().slice(0,60)},true);
+    });
+  });
+  // chegou nos planos = intenção forte
+  var plSec=document.getElementById('planos');
+  if(plSec&&'IntersectionObserver' in window){
+    new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){umaVez('planos',function(){track('VerPlanos',Object.assign({},KDA.produto,{value:17.90}),true);});o.disconnect();}})},{threshold:.35}).observe(plSec);
+  }
+  // profundidade de rolagem
+  addEventListener('scroll',function(){
+    var h=document.documentElement,pct=(h.scrollTop+innerHeight)/h.scrollHeight*100;
+    [25,50,75,90].forEach(function(m){ if(pct>=m) umaVez('r'+m,function(){track('Rolagem',{percentual:m},true);}); });
+  },{passive:true});
+  // tempo na página
+  [30,60,120].forEach(function(t){ setTimeout(function(){ if(document.visibilityState==='visible') track('TempoNaPagina',{segundos:t},true); },t*1000); });
+  // dúvidas abertas no FAQ
+  document.querySelectorAll('.faq details').forEach(function(d){
+    d.addEventListener('toggle',function(){ if(d.open) umaVez('faq'+d.querySelector('summary').textContent,function(){ track('AbriuFAQ',{pergunta:d.querySelector('summary').textContent.trim()},true); }); });
+  });
+  // pop-up: o botão do Básico abre a oferta do Completo por R$ 25,90 antes do checkout
+  var pop=document.getElementById('pop');
+  function fechaPop(){ pop.hidden=true; }
+  document.getElementById('btn-basico').addEventListener('click',function(e){
+    e.preventDefault(); pop.hidden=false; pop.querySelector('.btn').focus();
+    track('PopupCompleto2590',Object.assign({},KDA.produto,{value:25.90}),true);
+  });
+  document.getElementById('pop-x').addEventListener('click',fechaPop);
+  pop.addEventListener('click',function(e){ if(e.target===pop) fechaPop(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') fechaPop(); });
+  // placeholders das imagens que ainda não existem
+  function ph(img){
+    var d=document.createElement('div');d.className='ph';
+    d.style.cssText=img.getAttribute('style')||'';
+    var t=(img.dataset.ph||img.getAttribute('src')).split(' · ');
+    d.innerHTML='<div><i class="fa-regular fa-image" style="font-size:26px;margin-bottom:6px"><svg class="fai" style="width:1.000em" viewBox="0 0 512 512" aria-hidden="true"><use href="#fa-regular-image"/></svg></i><br>'+t[0]+'<small>'+(t.slice(1).join(' · '))+'</small></div>';
+    if(img.classList.contains('float'))d.classList.add('float'),d.style.minHeight="320px";
+    img.replaceWith(d);
+  }
+  document.querySelectorAll('img[data-ph]').forEach(function(img){
+    if(img.complete && img.naturalWidth===0) ph(img); else img.addEventListener('error',function(){ph(img)});
+  });
+  // marquee: duplica para loop contínuo
+  document.querySelectorAll('.mq').forEach(function(m){ m.innerHTML += m.innerHTML; });
+  // slider com setas, bolinhas e autoplay
+  document.querySelectorAll('[data-slider]').forEach(function(s){
+    var tr=s.querySelector('.track'),sl=tr.children,dots=s.querySelector('.dots'),i=0,timer;
+    for(var k=0;k<sl.length;k++){dots.appendChild(document.createElement('b'));}
+    function per(){return Math.max(1,Math.round(tr.clientWidth/sl[0].getBoundingClientRect().width));}
+    function go(n){var max=sl.length-per();i=n>max?0:(n<0?max:n);tr.scrollTo({left:sl[i].offsetLeft-tr.offsetLeft,behavior:'smooth'});}
+    function mark(){var x=tr.scrollLeft,best=0;for(var k=0;k<sl.length;k++){if(Math.abs(sl[k].offsetLeft-tr.offsetLeft-x)<Math.abs(sl[best].offsetLeft-tr.offsetLeft-x))best=k;}i=best;[].forEach.call(dots.children,function(d,k){d.classList.toggle('on',k===best)});}
+    tr.addEventListener('scroll',function(){clearTimeout(tr._t);tr._t=setTimeout(mark,80)});
+    s.querySelector('.l').onclick=function(){go(i-1);reset()};
+    s.querySelector('.r').onclick=function(){go(i+1);reset()};
+    function reset(){clearInterval(timer);timer=setInterval(function(){go(i+1)},5000);}
+    s.addEventListener('mouseenter',function(){clearInterval(timer)});s.addEventListener('mouseleave',reset);
+    mark();reset();
+  });
+  // reveal ao rolar
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  // barra fixa no celular depois do hero
+  var st=document.getElementById('sticky'),hero=document.querySelector('.hero'),pl=document.getElementById('planos');
+  function chk(){var h=hero.getBoundingClientRect().bottom<0,p=pl.getBoundingClientRect();var inPl=p.top<innerHeight&&p.bottom>0;st.classList.toggle('show',h&&!inPl);}
+  addEventListener('scroll',chk,{passive:true});chk();
+  // FAQ: abre um por vez
+  document.querySelectorAll('.faq details').forEach(function(d){d.addEventListener('toggle',function(){if(d.open)document.querySelectorAll('.faq details').forEach(function(o){if(o!==d)o.open=false})})});
+})();
+</script>
+</body>
+</html>
